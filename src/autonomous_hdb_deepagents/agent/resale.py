@@ -19,7 +19,7 @@ def normalize_flat_type(ft):
             return mappings[key]
     return ft
 
-async def resale_node(state: PipelineState):
+async def resale_node(state: PipelineState) -> PipelineState:
     town = (state.town or "TOA PAYOH").upper()
     flat_type = normalize_flat_type(state.flat_type)
     max_price = state.max_price or 600000

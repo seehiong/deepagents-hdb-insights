@@ -1,0 +1,2715 @@
+{
+"088256": {
+"blk": "1",
+"building": "CANTONMENT PRIMARY SCHOOL",
+"lat": 1.275472526232034,
+"lon": 103.8399626317482,
+"postal": "088256",
+"street": "CANTONMENT CLOSE"
+},
+"099138": {
+"blk": "160",
+"building": "CHIJ SAINT THERESA'S CONVENT",
+"lat": 1.275351775100545,
+"lon": 103.8224407016418,
+"postal": "099138",
+"street": "LOWER DELTA ROAD"
+},
+"099757": {
+"blk": "1",
+"building": "CHIJ (KELLOCK)",
+"lat": 1.275022722964019,
+"lon": 103.8281575648959,
+"postal": "099757",
+"street": "BUKIT TERESA ROAD"
+},
+"099840": {
+"blk": "1",
+"building": "RADIN MAS PRIMARY SCHOOL",
+"lat": 1.274958236226361,
+"lon": 103.8241882703726,
+"postal": "099840",
+"street": "BUKIT PURMEI AVENUE"
+},
+"109100": {
+"blk": "91",
+"building": "BLANGAH RISE PRIMARY SCHOOL",
+"lat": 1.276120479240372,
+"lon": 103.808628535239,
+"postal": "109100",
+"street": "TELOK BLANGAH HEIGHTS"
+},
+"127368": {
+"blk": "147",
+"building": "KENT RIDGE SECONDARY SCHOOL",
+"lat": 1.301227734260989,
+"lon": 103.7648896175657,
+"postal": "127368",
+"street": "WEST COAST ROAD"
+},
+"128104": {
+"blk": "50",
+"building": "QIFA PRIMARY SCHOOL",
+"lat": 1.313251138672717,
+"lon": 103.7567432619578,
+"postal": "128104",
+"street": "WEST COAST AVENUE"
+},
+"128806": {
+"blk": "30",
+"building": "NAN HUA PRIMARY SCHOOL",
+"lat": 1.319201599563877,
+"lon": 103.7610950657604,
+"postal": "128806",
+"street": "JALAN LEMPENG"
+},
+"129857": {
+"blk": "15",
+"building": "PEI TONG PRIMARY SCHOOL",
+"lat": 1.31619786415977,
+"lon": 103.7675998188441,
+"postal": "129857",
+"street": "CLEMENTI AVENUE 5"
+},
+"129903": {
+"blk": "8",
+"building": "CLEMENTI PRIMARY SCHOOL",
+"lat": 1.315063218278743,
+"lon": 103.7631444936865,
+"postal": "129903",
+"street": "CLEMENTI AVENUE 3"
+},
+"129904": {
+"blk": "10",
+"building": "CLEMENTI TOWN SECONDARY SCHOOL",
+"lat": 1.315539129450737,
+"lon": 103.7620205985233,
+"postal": "129904",
+"street": "CLEMENTI AVENUE 3"
+},
+"129956": {
+"blk": "41",
+"building": "NAN HUA HIGH SCHOOL",
+"lat": 1.308095295186052,
+"lon": 103.7685614467247,
+"postal": "129956",
+"street": "CLEMENTI AVENUE 1"
+},
+"129957": {
+"blk": "20",
+"building": "NUS HIGH SCHOOL OF MATHEMATICS AND SCIENCE",
+"lat": 1.306006780962482,
+"lon": 103.7701528077369,
+"postal": "129957",
+"street": "CLEMENTI AVENUE 1"
+},
+"138572": {
+"blk": "1",
+"building": "SCHOOL OF SCIENCE AND TECHNOLOGY, SINGAPORE",
+"lat": 1.312928106002766,
+"lon": 103.7740115293219,
+"postal": "138572",
+"street": "TECHNOLOGY DRIVE"
+},
+"139648": {
+"blk": "100",
+"building": "FAIRFIELD METHODIST SCHOOL (PRIMARY)",
+"lat": 1.300540824534253,
+"lon": 103.7854382700432,
+"postal": "139648",
+"street": "DOVER ROAD"
+},
+"139649": {
+"blk": "102",
+"building": "FAIRFIELD METHODIST SCHOOL (SECONDARY)",
+"lat": 1.301633743958234,
+"lon": 103.7840996471483,
+"postal": "139649",
+"street": "DOVER ROAD"
+},
+"139650": {
+"blk": "121",
+"building": "ANGLO-CHINESE SCHOOL (INDEPENDENT)",
+"lat": 1.303704092577828,
+"lon": 103.7803634176709,
+"postal": "139650",
+"street": "DOVER ROAD"
+},
+"139657": {
+"blk": "1020",
+"building": "NEW TOWN SECONDARY SCHOOL",
+"lat": 1.309775900113593,
+"lon": 103.7731886342096,
+"postal": "139657",
+"street": "DOVER ROAD"
+},
+"139745": {
+"blk": "25",
+"building": "ANGLO-CHINESE JUNIOR COLLEGE",
+"lat": 1.303042551933919,
+"lon": 103.7853584364079,
+"postal": "139745",
+"street": "DOVER CLOSE EAST"
+},
+"148800": {
+"blk": "1",
+"building": "QUEENSTOWN SECONDARY SCHOOL",
+"lat": 1.293521267746537,
+"lon": 103.8131909800548,
+"postal": "148800",
+"street": "STRATHMORE ROAD"
+},
+"148812": {
+"blk": "300",
+"building": "NEW TOWN PRIMARY SCHOOL",
+"lat": 1.299641881810217,
+"lon": 103.8001021630402,
+"postal": "148812",
+"street": "TANGLIN HALT ROAD"
+},
+"149295": {
+"blk": "2A",
+"building": "QUEENSWAY SECONDARY SCHOOL",
+"lat": 1.300222715921892,
+"lon": 103.8022072916252,
+"postal": "149295",
+"street": "MARGARET DRIVE"
+},
+"149303": {
+"blk": "310",
+"building": "QUEENSTOWN PRIMARY SCHOOL",
+"lat": 1.295593650090142,
+"lon": 103.8075486173318,
+"postal": "149303",
+"street": "MARGARET DRIVE"
+},
+"158901": {
+"blk": "100",
+"building": "GAN ENG SENG PRIMARY SCHOOL",
+"lat": 1.285595164949621,
+"lon": 103.8155474100632,
+"postal": "158901",
+"street": "REDHILL CLOSE"
+},
+"159016": {
+"blk": "2A",
+"building": "ALEXANDRA PRIMARY SCHOOL",
+"lat": 1.291334391613348,
+"lon": 103.8244246805311,
+"postal": "159016",
+"street": "PRINCE CHARLES CRESCENT"
+},
+"159050": {
+"blk": "10",
+"building": "BUKIT MERAH SECONDARY SCHOOL",
+"lat": 1.285692830642895,
+"lon": 103.8134389293932,
+"postal": "159050",
+"street": "LENGKOK BAHRU"
+},
+"159561": {
+"blk": "1",
+"building": "GAN ENG SENG SCHOOL",
+"lat": 1.289071144857723,
+"lon": 103.8237336730892,
+"postal": "159561",
+"street": "HENDERSON ROAD"
+},
+"168622": {
+"blk": "3",
+"building": "OUTRAM SECONDARY SCHOOL",
+"lat": 1.286513574647369,
+"lon": 103.837127264403,
+"postal": "168622",
+"street": "YORK HILL"
+},
+"169485": {
+"blk": "51",
+"building": "ZHANGDE PRIMARY SCHOOL",
+"lat": 1.284211533353803,
+"lon": 103.8259518756613,
+"postal": "169485",
+"street": "JALAN MEMBINA"
+},
+"217567": {
+"blk": "2",
+"building": "FARRER PARK PRIMARY SCHOOL",
+"lat": 1.312368676813718,
+"lon": 103.8507664029651,
+"postal": "217567",
+"street": "FARRER PARK ROAD"
+},
+"227968": {
+"blk": "1",
+"building": "SCHOOL OF THE ARTS (SOTA)",
+"lat": 1.299364804113185,
+"lon": 103.8486874193626,
+"postal": "227968",
+"street": "ZUBIR SAID DRIVE"
+},
+"227988": {
+"blk": "16",
+"building": "ANGLO-CHINESE SCHOOL (JUNIOR)",
+"lat": 1.309350412749673,
+"lon": 103.840950265464,
+"postal": "227988",
+"street": "WINSTEDT ROAD"
+},
+"228197": {
+"blk": "136",
+"building": "ST. MARGARET'S SCHOOL (PRIMARY)",
+"lat": 1.30390355715255,
+"lon": 103.8459553156046,
+"postal": "228197",
+"street": "SOPHIA ROAD"
+},
+"237993": {
+"blk": "2",
+"building": "RIVER VALLEY PRIMARY SCHOOL",
+"lat": 1.294223284616904,
+"lon": 103.8358151658283,
+"postal": "237993",
+"street": "RIVER VALLEY GREEN"
+},
+"247961": {
+"blk": "357",
+"building": "CRESCENT GIRLS' SCHOOL",
+"lat": 1.293319470771038,
+"lon": 103.8175444617547,
+"postal": "247961",
+"street": "TANGLIN ROAD"
+},
+"259240": {
+"blk": "111",
+"building": "SAINT MARGARET'S SCHOOL (SECONDARY)",
+"lat": 1.320068213633615,
+"lon": 103.8099511400599,
+"postal": "259240",
+"street": "FARRER ROAD"
+},
+"268097": {
+"blk": "52",
+"building": "NANYANG PRIMARY SCHOOL",
+"lat": 1.320847499045325,
+"lon": 103.8077501552959,
+"postal": "268097",
+"street": "KING'S ROAD"
+},
+"269734": {
+"blk": "661",
+"building": "HWA CHONG INSTITUTION (AUDITORIUM)",
+"lat": 1.32561493280909,
+"lon": 103.8057305748391,
+"postal": "269734",
+"street": "BUKIT TIMAH ROAD"
+},
+"278790": {
+"blk": "1",
+"building": "HENRY PARK PRIMARY SCHOOL",
+"lat": 1.316676461783479,
+"lon": 103.7842962277468,
+"postal": "278790",
+"street": "HOLLAND GROVE ROAD"
+},
+"288683": {
+"blk": "2",
+"building": "NANYANG GIRLS' HIGH SCHOOL",
+"lat": 1.330583266664794,
+"lon": 103.8024209799424,
+"postal": "288683",
+"street": "LINDEN DRIVE"
+},
+"288913": {
+"blk": "37",
+"building": "NATIONAL JUNIOR COLLEGE",
+"lat": 1.330292910721726,
+"lon": 103.804110905425,
+"postal": "288913",
+"street": "HILLCREST ROAD"
+},
+"289072": {
+"blk": "21",
+"building": "RAFFLES GIRLS' PRIMARY SCHOOL",
+"lat": 1.329404260001214,
+"lon": 103.806442915912,
+"postal": "289072",
+"street": "HILLCREST ROAD"
+},
+"297754": {
+"blk": "20",
+"building": "MARYMOUNT CONVENT SCHOOL",
+"lat": 1.340366769873745,
+"lon": 103.8400210644257,
+"postal": "297754",
+"street": "MARYMOUNT ROAD"
+},
+"297822": {
+"blk": "129",
+"building": "CATHOLIC JUNIOR COLLEGE",
+"lat": 1.324556057832193,
+"lon": 103.8350288423532,
+"postal": "297822",
+"street": "WHITLEY ROAD"
+},
+"308274": {
+"blk": "38",
+"building": "SAINT JOSEPH'S INSTITUTION",
+"lat": 1.323653134901521,
+"lon": 103.8284989749843,
+"postal": "308274",
+"street": "MALCOLM ROAD"
+},
+"309331": {
+"blk": "3",
+"building": "SAINT JOSEPH'S INSTITUTION JUNIOR",
+"lat": 1.317728609869134,
+"lon": 103.8456119352347,
+"postal": "309331",
+"street": "ESSEX ROAD"
+},
+"309437": {
+"blk": "190",
+"building": "SINGAPORE CHINESE GIRLS' SCHOOL",
+"lat": 1.320634083518409,
+"lon": 103.8281649669527,
+"postal": "309437",
+"street": "DUNEARN ROAD"
+},
+"309918": {
+"blk": "50",
+"building": "ANGLO-CHINESE SCHOOL (PRIMARY)",
+"lat": 1.31837054523522,
+"lon": 103.8356097323541,
+"postal": "309918",
+"street": "BARKER ROAD"
+},
+"309919": {
+"blk": "60",
+"building": "ANGLO-CHINESE SCHOOL (BARKER ROAD)",
+"lat": 1.319616491513279,
+"lon": 103.8357726899882,
+"postal": "309919",
+"street": "BARKER ROAD"
+},
+"318871": {
+"blk": "2",
+"building": "RAFFLES GIRLS' SCHOOL (SECONDARY)",
+"lat": 1.342174799322947,
+"lon": 103.8431340472698,
+"postal": "318871",
+"street": "BRADDELL RISE"
+},
+"318990": {
+"blk": "1",
+"building": "BEATTY SECONDARY SCHOOL",
+"lat": 1.341790284928019,
+"lon": 103.8522808423451,
+"postal": "318990",
+"street": "TOA PAYOH NORTH"
+},
+"319252": {
+"blk": "7",
+"building": "FIRST TOA PAYOH PRIMARY SCHOOL",
+"lat": 1.34032299499939,
+"lon": 103.8555299061816,
+"postal": "319252",
+"street": "LORONG 8 TOA PAYOH"
+},
+"319320": {
+"blk": "16",
+"building": "PEI CHUN PUBLIC SCHOOL",
+"lat": 1.33737358725953,
+"lon": 103.8555855780611,
+"postal": "319320",
+"street": "LORONG 7 TOA PAYOH"
+},
+"319580": {
+"blk": "15",
+"building": "KHENG CHENG SCHOOL",
+"lat": 1.337338193563907,
+"lon": 103.8471485018234,
+"postal": "319580",
+"street": "LORONG 3 TOA PAYOH"
+},
+"319764": {
+"blk": "626",
+"building": "CHIJ SECONDARY (TOA PAYOH)",
+"lat": 1.332460799483043,
+"lon": 103.8432716250826,
+"postal": "319764",
+"street": "LORONG 1 TOA PAYOH"
+},
+"319765": {
+"blk": "628",
+"building": "CHIJ PRIMARY (TOA PAYOH)",
+"lat": 1.332752647115879,
+"lon": 103.8418472637856,
+"postal": "319765",
+"street": "LORONG 1 TOA PAYOH"
+},
+"327829": {
+"blk": "30",
+"building": "HONG WEN SCHOOL",
+"lat": 1.321759999645534,
+"lon": 103.8576284688807,
+"postal": "327829",
+"street": "TOWNER ROAD"
+},
+"327830": {
+"blk": "151",
+"building": "NORTHLIGHT SCHOOL",
+"lat": 1.319100215816715,
+"lon": 103.8557595535299,
+"postal": "327830",
+"street": "TOWNER ROAD"
+},
+"327919": {
+"blk": "1",
+"building": "BENDEMEER SECONDARY SCHOOL",
+"lat": 1.324611113079975,
+"lon": 103.8609702844009,
+"postal": "327919",
+"street": "SAINT WILFRED ROAD"
+},
+"339948": {
+"blk": "91",
+"building": "BENDEMEER PRIMARY SCHOOL",
+"lat": 1.321812507804748,
+"lon": 103.8654041676288,
+"postal": "339948",
+"street": "BENDEMEER ROAD"
+},
+"349692": {
+"blk": "1",
+"building": "CEDAR GIRLS' SECONDARY SCHOOL",
+"lat": 1.333758002163343,
+"lon": 103.8739330648855,
+"postal": "349692",
+"street": "CEDAR AVENUE"
+},
+"349700": {
+"blk": "15",
+"building": "CEDAR PRIMARY SCHOOL",
+"lat": 1.335588501431211,
+"lon": 103.8756210494394,
+"postal": "349700",
+"street": "CEDAR AVENUE"
+},
+"357691": {
+"blk": "5",
+"building": "SAINT ANDREW'S JUNIOR COLLEGE",
+"lat": 1.333065157409554,
+"lon": 103.8635763770552,
+"postal": "357691",
+"street": "SORBY ADAMS DRIVE"
+},
+"359337": {
+"blk": "2",
+"building": "ST ANDREW'S SCHOOL (JUNIOR)",
+"lat": 1.331402553088687,
+"lon": 103.8651171343843,
+"postal": "359337",
+"street": "FRANCIS THOMAS DRIVE"
+},
+"359342": {
+"blk": "15",
+"building": "ST ANDREW'S SCHOOL (SECONDARY)",
+"lat": 1.330693609680754,
+"lon": 103.8662491385613,
+"postal": "359342",
+"street": "FRANCIS THOMAS DRIVE"
+},
+"368051": {
+"blk": "25",
+"building": "MARIS STELLA HIGH SCHOOL",
+"lat": 1.341394733236683,
+"lon": 103.8778524844351,
+"postal": "368051",
+"street": "MOUNT VERNON ROAD"
+},
+"387621": {
+"blk": "1",
+"building": "CANOSSA CATHOLIC PRIMARY SCHOOL",
+"lat": 1.326644245448396,
+"lon": 103.8822279648518,
+"postal": "387621",
+"street": "SALLIM ROAD"
+},
+"389705": {
+"blk": "2",
+"building": "GEYLANG METHODIST SCHOOL (SECONDARY)",
+"lat": 1.31764900474602,
+"lon": 103.8826611293028,
+"postal": "389705",
+"street": "GEYLANG EAST CENTRAL"
+},
+"389706": {
+"blk": "4",
+"building": "GEYLANG METHODIST SCHOOL (PRIMARY)",
+"lat": 1.317591267572844,
+"lon": 103.883845744916,
+"postal": "389706",
+"street": "GEYLANG EAST CENTRAL"
+},
+"399772": {
+"blk": "350",
+"building": "KONG HWA SCHOOL",
+"lat": 1.310996740091935,
+"lon": 103.8883520290672,
+"postal": "399772",
+"street": "GUILLEMARD ROAD"
+},
+"399935": {
+"blk": "61",
+"building": "BROADRICK SECONDARY SCHOOL",
+"lat": 1.307050611234331,
+"lon": 103.886917922608,
+"postal": "399935",
+"street": "DAKOTA CRESCENT"
+},
+"408931": {
+"blk": "10",
+"building": "MAHA BODHI SCHOOL",
+"lat": 1.328470866583848,
+"lon": 103.9012987373137,
+"postal": "408931",
+"street": "UBI AVENUE 1"
+},
+"408940": {
+"blk": "20",
+"building": "MANJUSRI SECONDARY SCHOOL",
+"lat": 1.32747123084847,
+"lon": 103.9017199638308,
+"postal": "408940",
+"street": "UBI AVENUE 1"
+},
+"424821": {
+"blk": "17",
+"building": "CHIJ (KATONG) PRIMARY",
+"lat": 1.306485352770875,
+"lon": 103.9111056204962,
+"postal": "424821",
+"street": "MARTIA ROAD"
+},
+"427072": {
+"blk": "51",
+"building": "HAIG GIRLS' SCHOOL",
+"lat": 1.311943442713839,
+"lon": 103.9029025571947,
+"postal": "427072",
+"street": "KOON SENG ROAD"
+},
+"429058": {
+"blk": "490",
+"building": "SAINT PATRICK'S SCHOOL",
+"lat": 1.307883418718001,
+"lon": 103.9176381937125,
+"postal": "429058",
+"street": "EAST COAST ROAD"
+},
+"436895": {
+"blk": "10",
+"building": "DUNMAN HIGH SCHOOL",
+"lat": 1.299962160149622,
+"lon": 103.8829415598902,
+"postal": "436895",
+"street": "TANJONG RHU ROAD"
+},
+"437259": {
+"blk": "10",
+"building": "TANJONG KATONG PRIMARY SCHOOL",
+"lat": 1.305257832462434,
+"lon": 103.9001626530914,
+"postal": "437259",
+"street": "SERAYA ROAD"
+},
+"438796": {
+"blk": "130",
+"building": "TANJONG KATONG SECONDARY SCHOOL",
+"lat": 1.308735159553417,
+"lon": 103.8972251961986,
+"postal": "438796",
+"street": "HAIG ROAD"
+},
+"439012": {
+"blk": "50",
+"building": "CHUNG CHENG HIGH SCHOOL (MAIN)",
+"lat": 1.305091547530479,
+"lon": 103.8916532293727,
+"postal": "439012",
+"street": "GOODMAN ROAD"
+},
+"439272": {
+"blk": "20",
+"building": "TANJONG KATONG GIRLS' SCHOOL",
+"lat": 1.308212746272852,
+"lon": 103.8958200942289,
+"postal": "439272",
+"street": "DUNMAN LANE"
+},
+"448880": {
+"blk": "2",
+"building": "VICTORIA SCHOOL",
+"lat": 1.308713027075099,
+"lon": 103.9279809666388,
+"postal": "448880",
+"street": "SIGLAP LINK"
+},
+"449035": {
+"blk": "20",
+"building": "VICTORIA JUNIOR COLLEGE",
+"lat": 1.306701741774799,
+"lon": 103.9199827041485,
+"postal": "449035",
+"street": "MARINE VISTA"
+},
+"449149": {
+"blk": "344",
+"building": "NGEE ANN PRIMARY SCHOOL",
+"lat": 1.305525059104983,
+"lon": 103.9174630174967,
+"postal": "449149",
+"street": "MARINE TERRACE"
+},
+"449150": {
+"blk": "346",
+"building": "CHIJ KATONG CONVENT",
+"lat": 1.306442680348951,
+"lon": 103.9171443500279,
+"postal": "449150",
+"street": "MARINE TERRACE"
+},
+"449761": {
+"blk": "49",
+"building": "TAO NAN SCHOOL",
+"lat": 1.305285286873217,
+"lon": 103.9115531523253,
+"postal": "449761",
+"street": "MARINE CRESCENT"
+},
+"455789": {
+"blk": "20",
+"building": "SAINT STEPHEN'S SCHOOL",
+"lat": 1.318789972951361,
+"lon": 103.9172581295975,
+"postal": "455789",
+"street": "SIGLAP VIEW"
+},
+"458436": {
+"blk": "48",
+"building": "OPERA ESTATE PRIMARY SCHOOL",
+"lat": 1.319319144362567,
+"lon": 103.923788259248,
+"postal": "458436",
+"street": "FIDELIO STREET"
+},
+"465561": {
+"blk": "600",
+"building": "TEMASEK SECONDARY SCHOOL",
+"lat": 1.315916731506153,
+"lon": 103.9475641120216,
+"postal": "465561",
+"street": "UPPER EAST COAST ROAD"
+},
+"468585": {
+"blk": "1",
+"building": "BEDOK SOUTH SECONDARY SCHOOL",
+"lat": 1.325136551591829,
+"lon": 103.9509891392604,
+"postal": "468585",
+"street": "JALAN LANGGAR BEDOK"
+},
+"469293": {
+"blk": "6",
+"building": "BEDOK VIEW SECONDARY SCHOOL",
+"lat": 1.324157040296861,
+"lon": 103.9437762450238,
+"postal": "469293",
+"street": "BEDOK SOUTH AVENUE 3"
+},
+"469300": {
+"blk": "501",
+"building": "TEMASEK PRIMARY SCHOOL",
+"lat": 1.317706775513332,
+"lon": 103.9455906691627,
+"postal": "469300",
+"street": "BEDOK SOUTH AVENUE 3"
+},
+"469317": {
+"blk": "1",
+"building": "BEDOK GREEN PRIMARY SCHOOL",
+"lat": 1.323445932879926,
+"lon": 103.937878976352,
+"postal": "469317",
+"street": "BEDOK SOUTH AVENUE 2"
+},
+"469623": {
+"blk": "56",
+"building": "YU NENG PRIMARY SCHOOL",
+"lat": 1.333889303440688,
+"lon": 103.9321448573552,
+"postal": "469623",
+"street": "BEDOK NORTH STREET 3"
+},
+"469680": {
+"blk": "307",
+"building": "FENGSHAN PRIMARY SCHOOL",
+"lat": 1.32980598760785,
+"lon": 103.9317102930578,
+"postal": "469680",
+"street": "BEDOK NORTH ROAD"
+},
+"469700": {
+"blk": "1600",
+"building": "SAINT ANTHONY'S CANOSSIAN SECONDARY SCHOOL",
+"lat": 1.334663134988562,
+"lon": 103.9419771669314,
+"postal": "469700",
+"street": "BEDOK NORTH AVENUE 4"
+},
+"469701": {
+"blk": "1602",
+"building": "SAINT ANTHONY'S CANOSSIAN PRIMARY SCHOOL",
+"lat": 1.33472537301891,
+"lon": 103.9412348682017,
+"postal": "469701",
+"street": "BEDOK NORTH AVENUE 4"
+},
+"469719": {
+"blk": "350",
+"building": "RED SWASTIKA SCHOOL",
+"lat": 1.333242978477317,
+"lon": 103.9343323144038,
+"postal": "469719",
+"street": "BEDOK NORTH AVENUE 3"
+},
+"469722": {
+"blk": "360",
+"building": "BEDOK GREEN SECONDARY SCHOOL",
+"lat": 1.33451947288432,
+"lon": 103.9350283833453,
+"postal": "469722",
+"street": "BEDOK NORTH AVENUE 3"
+},
+"479226": {
+"blk": "52",
+"building": "DAMAI PRIMARY SCHOOL",
+"lat": 1.335461068004069,
+"lon": 103.9212701696126,
+"postal": "479226",
+"street": "BEDOK RESERVOIR CRESCENT"
+},
+"479229": {
+"blk": "4800",
+"building": "DAMAI SECONDARY SCHOOL",
+"lat": 1.33692798510394,
+"lon": 103.9270916534379,
+"postal": "479229",
+"street": "BEDOK RESERVOIR ROAD"
+},
+"479239": {
+"blk": "50",
+"building": "TELOK KURAU PRIMARY SCHOOL",
+"lat": 1.331045854413487,
+"lon": 103.9109340113368,
+"postal": "479239",
+"street": "BEDOK RESERVOIR ROAD"
+},
+"487012": {
+"blk": "600",
+"building": "ALL SAINTS' CHURCH, SINGAPORE",
+"lat": 1.330581262051284,
+"lon": 103.9410825130811,
+"postal": "487012",
+"street": "UPPER CHANGI ROAD"
+},
+"518798": {
+"blk": "20",
+"building": "MERIDIAN PRIMARY SCHOOL",
+"lat": 1.375528316584852,
+"lon": 103.9348890785176,
+"postal": "518798",
+"street": "PASIR RIS STREET 71"
+},
+"518799": {
+"blk": "21",
+"building": "TAMPINES MERIDIAN JUNIOR COLLEGE",
+"lat": 1.376333469096834,
+"lon": 103.9369907234404,
+"postal": "518799",
+"street": "PASIR RIS STREET 71"
+},
+"518866": {
+"blk": "11",
+"building": "ELIAS PARK PRIMARY SCHOOL",
+"lat": 1.374512693777769,
+"lon": 103.9451281171382,
+"postal": "518866",
+"street": "PASIR RIS STREET 52"
+},
+"518901": {
+"blk": "31",
+"building": "MERIDIAN SECONDARY SCHOOL",
+"lat": 1.367246849201311,
+"lon": 103.9489724836285,
+"postal": "518901",
+"street": "PASIR RIS STREET 51"
+},
+"518934": {
+"blk": "11",
+"building": "PASIR RIS CREST SECONDARY SCHOOL",
+"lat": 1.372840601022477,
+"lon": 103.9597282029184,
+"postal": "518934",
+"street": "PASIR RIS STREET 41"
+},
+"518935": {
+"blk": "30",
+"building": "CASUARINA PRIMARY SCHOOL",
+"lat": 1.372460639280005,
+"lon": 103.9570202861143,
+"postal": "518935",
+"street": "PASIR RIS STREET 41"
+},
+"518968": {
+"blk": "5",
+"building": "PASIR RIS PRIMARY SCHOOL",
+"lat": 1.372418702455316,
+"lon": 103.9628072121161,
+"postal": "518968",
+"street": "PASIR RIS STREET 21"
+},
+"518969": {
+"blk": "15",
+"building": "HAI SING CATHOLIC SCHOOL (TILL 31 DEC 2025)",
+"lat": 1.369330556966364,
+"lon": 103.9627629427641,
+"postal": "518969",
+"street": "PASIR RIS STREET 21"
+},
+"519073": {
+"blk": "12",
+"building": "LOYANG VIEW SECONDARY SCHOOL",
+"lat": 1.366584171672383,
+"lon": 103.9569445857245,
+"postal": "519073",
+"street": "PASIR RIS STREET 11"
+},
+"519075": {
+"blk": "2",
+"building": "WHITE SANDS PRIMARY SCHOOL",
+"lat": 1.365557146685551,
+"lon": 103.9609188693188,
+"postal": "519075",
+"street": "PASIR RIS STREET 11"
+},
+"519421": {
+"blk": "9",
+"building": "HAI SING CATHOLIC SCHOOL (U/C)",
+"lat": 1.374337170747808,
+"lon": 103.9545445489052,
+"postal": "519421",
+"street": "PASIR RIS DRIVE 6"
+},
+"519524": {
+"blk": "60",
+"building": "PARK VIEW PRIMARY SCHOOL",
+"lat": 1.377380698542497,
+"lon": 103.9395416956535,
+"postal": "519524",
+"street": "PASIR RIS DRIVE 1"
+},
+"528565": {
+"blk": "51",
+"building": "ANGSANA PRIMARY SCHOOL",
+"lat": 1.363605905883133,
+"lon": 103.9389409003993,
+"postal": "528565",
+"street": "TAMPINES STREET 61"
+},
+"528906": {
+"blk": "2",
+"building": "JUNYUAN PRIMARY SCHOOL",
+"lat": 1.347870747667462,
+"lon": 103.9392217090732,
+"postal": "528906",
+"street": "TAMPINES STREET 91"
+},
+"528933": {
+"blk": "11",
+"building": "JUNYUAN SECONDARY SCHOOL",
+"lat": 1.353613152635378,
+"lon": 103.9338861658239,
+"postal": "528933",
+"street": "TAMPINES STREET 84"
+},
+"528986": {
+"blk": "2",
+"building": "SAINT HILDA'S SECONDARY SCHOOL",
+"lat": 1.349739223853801,
+"lon": 103.9376080321475,
+"postal": "528986",
+"street": "TAMPINES STREET 82"
+},
+"529067": {
+"blk": "21",
+"building": "POI CHING SCHOOL",
+"lat": 1.35765122315688,
+"lon": 103.9352464771987,
+"postal": "529067",
+"street": "TAMPINES STREET 71"
+},
+"529093": {
+"blk": "21",
+"building": "DUNMAN SECONDARY SCHOOL",
+"lat": 1.360652583370217,
+"lon": 103.9562139069653,
+"postal": "529093",
+"street": "TAMPINES STREET 45"
+},
+"529176": {
+"blk": "1",
+"building": "GONGSHANG PRIMARY SCHOOL",
+"lat": 1.357237213932984,
+"lon": 103.9491153201717,
+"postal": "529176",
+"street": "TAMPINES STREET 42"
+},
+"529231": {
+"blk": "30",
+"building": "EAST SPRING SECONDARY SCHOOL",
+"lat": 1.356225089925808,
+"lon": 103.9606407002974,
+"postal": "529231",
+"street": "TAMPINES STREET 34"
+},
+"529258": {
+"blk": "31",
+"building": "EAST SPRING PRIMARY SCHOOL",
+"lat": 1.352684007463578,
+"lon": 103.9616768491644,
+"postal": "529258",
+"street": "TAMPINES STREET 33"
+},
+"529283": {
+"blk": "1",
+"building": "NGEE ANN SECONDARY SCHOOL",
+"lat": 1.354475257558064,
+"lon": 103.9567472624953,
+"postal": "529283",
+"street": "TAMPINES STREET 32"
+},
+"529392": {
+"blk": "1",
+"building": "CHONGZHENG PRIMARY SCHOOL",
+"lat": 1.350707392377436,
+"lon": 103.951399541868,
+"postal": "529392",
+"street": "TAMPINES STREET 21"
+},
+"529393": {
+"blk": "3",
+"building": "YUMIN PRIMARY SCHOOL",
+"lat": 1.351291776569808,
+"lon": 103.9504619270873,
+"postal": "529393",
+"street": "TAMPINES STREET 21"
+},
+"529400": {
+"blk": "390",
+"building": "PASIR RIS SECONDARY SCHOOL",
+"lat": 1.354227326533977,
+"lon": 103.9489626262035,
+"postal": "529400",
+"street": "TAMPINES STREET 21"
+},
+"529426": {
+"blk": "250",
+"building": "TAMPINES PRIMARY SCHOOL",
+"lat": 1.349778708059279,
+"lon": 103.9440046849856,
+"postal": "529426",
+"street": "TAMPINES STREET 12"
+},
+"529427": {
+"blk": "252",
+"building": "TAMPINES SECONDARY SCHOOL",
+"lat": 1.34926094811197,
+"lon": 103.9442637095066,
+"postal": "529427",
+"street": "TAMPINES STREET 12"
+},
+"529564": {
+"blk": "2",
+"building": "TEMASEK JUNIOR COLLEGE",
+"lat": 1.357280172558621,
+"lon": 103.9561859363937,
+"postal": "529564",
+"street": "TAMPINES AVENUE 9"
+},
+"529565": {
+"blk": "30",
+"building": "TAMPINES NORTH PRIMARY SCHOOL",
+"lat": 1.360476414846836,
+"lon": 103.9487257828322,
+"postal": "529565",
+"street": "TAMPINES AVENUE 9"
+},
+"529593": {
+"blk": "30",
+"building": "SPRINGFIELD SECONDARY SCHOOL",
+"lat": 1.349573034714754,
+"lon": 103.9303544606924,
+"postal": "529593",
+"street": "TAMPINES AVENUE 8"
+},
+"529706": {
+"blk": "2",
+"building": "SAINT HILDA'S PRIMARY SCHOOL",
+"lat": 1.349385650363364,
+"lon": 103.9370071336614,
+"postal": "529706",
+"street": "TAMPINES AVENUE 3"
+},
+"529894": {
+"blk": "23",
+"building": "CHANGKAT CHANGI SECONDARY SCHOOL",
+"lat": 1.339506300728762,
+"lon": 103.9532455255639,
+"postal": "529894",
+"street": "SIMEI STREET 3"
+},
+"529896": {
+"blk": "11",
+"building": "CHANGKAT PRIMARY SCHOOL",
+"lat": 1.340231639516331,
+"lon": 103.9520801140343,
+"postal": "529896",
+"street": "SIMEI STREET 3"
+},
+"534237": {
+"blk": "11",
+"building": "SERANGOON SECONDARY SCHOOL",
+"lat": 1.374655388274423,
+"lon": 103.902138740699,
+"postal": "534237",
+"street": "UPPER SERANGOON VIEW"
+},
+"534238": {
+"blk": "1",
+"building": "HOUGANG PRIMARY SCHOOL",
+"lat": 1.377382452314626,
+"lon": 103.8808052745566,
+"postal": "534238",
+"street": "HOUGANG STREET 93"
+},
+"534256": {
+"blk": "2",
+"building": "HOUGANG SECONDARY SCHOOL",
+"lat": 1.377628795531905,
+"lon": 103.8825391089642,
+"postal": "534256",
+"street": "HOUGANG STREET 93"
+},
+"534768": {
+"blk": "1033",
+"building": "ANDERSON SERANGOON JUNIOR COLLEGE",
+"lat": 1.365043420024426,
+"lon": 103.8870388093729,
+"postal": "534768",
+"street": "UPPER SERANGOON ROAD"
+},
+"534786": {
+"blk": "1191",
+"building": "HOLY INNOCENTS' HIGH SCHOOL",
+"lat": 1.371545088222631,
+"lon": 103.8963988142639,
+"postal": "534786",
+"street": "UPPER SERANGOON ROAD"
+},
+"534793": {
+"blk": "1257",
+"building": "CHIJ OUR LADY OF THE NATIVITY",
+"lat": 1.373302971401289,
+"lon": 103.8975757283031,
+"postal": "534793",
+"street": "UPPER SERANGOON ROAD"
+},
+"536451": {
+"blk": "5",
+"building": "HOLY INNOCENTS' PRIMARY SCHOOL",
+"lat": 1.366938308773486,
+"lon": 103.8941148997942,
+"postal": "536451",
+"street": "LORONG LOW KOON"
+},
+"536741": {
+"blk": "298",
+"building": "PAYA LEBAR METHODIST GIRLS' SCHOOL (PRIMARY)",
+"lat": 1.349472762683966,
+"lon": 103.8849713431423,
+"postal": "536741",
+"street": "LORONG AH SOO"
+},
+"536742": {
+"blk": "296",
+"building": "PAYA LEBAR METHODIST GIRLS' SCHOOL (SECONDARY)",
+"lat": 1.35096755912522,
+"lon": 103.8851200505879,
+"postal": "536742",
+"street": "LORONG AH SOO"
+},
+"538403": {
+"blk": "10",
+"building": "BARTLEY SECONDARY SCHOOL",
+"lat": 1.339954155878111,
+"lon": 103.8828062117046,
+"postal": "538403",
+"street": "JALAN BUNGA RAMPAI"
+},
+"538720": {
+"blk": "1",
+"building": "YIO CHU KANG PRIMARY SCHOOL",
+"lat": 1.37793264345277,
+"lon": 103.885643682171,
+"postal": "538720",
+"street": "HOUGANG STREET 51"
+},
+"538784": {
+"blk": "9",
+"building": "XINMIN PRIMARY SCHOOL",
+"lat": 1.371395489419313,
+"lon": 103.883080767491,
+"postal": "538784",
+"street": "HOUGANG AVENUE 8"
+},
+"538785": {
+"blk": "50",
+"building": "MONTFORT SECONDARY SCHOOL",
+"lat": 1.373961316569128,
+"lon": 103.8889283725771,
+"postal": "538785",
+"street": "HOUGANG AVENUE 8"
+},
+"538786": {
+"blk": "52",
+"building": "MONTFORT JUNIOR SCHOOL",
+"lat": 1.373824440759788,
+"lon": 103.889307782925,
+"postal": "538786",
+"street": "HOUGANG AVENUE 8"
+},
+"538787": {
+"blk": "61",
+"building": "PUNGGOL PRIMARY SCHOOL",
+"lat": 1.377794511910953,
+"lon": 103.8945069336673,
+"postal": "538787",
+"street": "HOUGANG AVENUE 8"
+},
+"538789": {
+"blk": "11",
+"building": "XINMIN SECONDARY SCHOOL",
+"lat": 1.372558847000039,
+"lon": 103.8830516138498,
+"postal": "538789",
+"street": "HOUGANG AVENUE 8"
+},
+"538882": {
+"blk": "45",
+"building": "XINGHUA PRIMARY SCHOOL",
+"lat": 1.357908935895362,
+"lon": 103.8904728879052,
+"postal": "538882",
+"street": "HOUGANG AVENUE 1"
+},
+"538884": {
+"blk": "47",
+"building": "YUYING SECONDARY SCHOOL",
+"lat": 1.35713595302468,
+"lon": 103.8901947552866,
+"postal": "538884",
+"street": "HOUGANG AVENUE 1"
+},
+"544799": {
+"blk": "71",
+"building": "SPRINGDALE PRIMARY SCHOOL",
+"lat": 1.394670102992936,
+"lon": 103.8899262212472,
+"postal": "544799",
+"street": "ANCHORVALE LINK"
+},
+"544822": {
+"blk": "150",
+"building": "PALM VIEW PRIMARY SCHOOL",
+"lat": 1.383769230221237,
+"lon": 103.891354675017,
+"postal": "544822",
+"street": "COMPASSVALE BOW"
+},
+"544969": {
+"blk": "31",
+"building": "ANCHOR GREEN PRIMARY SCHOOL",
+"lat": 1.390369986546132,
+"lon": 103.8871653759329,
+"postal": "544969",
+"street": "ANCHORVALE DRIVE"
+},
+"544974": {
+"blk": "20",
+"building": "NORTH VISTA PRIMARY SCHOOL",
+"lat": 1.382822430162999,
+"lon": 103.8959618779278,
+"postal": "544974",
+"street": "COMPASSVALE LINK"
+},
+"545079": {
+"blk": "20",
+"building": "NAN CHIAU HIGH SCHOOL",
+"lat": 1.388795824983993,
+"lon": 103.8900044237636,
+"postal": "545079",
+"street": "ANCHORVALE LINK"
+},
+"545080": {
+"blk": "50",
+"building": "NAN CHIAU PRIMARY SCHOOL",
+"lat": 1.392211499065922,
+"lon": 103.8911809281854,
+"postal": "545080",
+"street": "ANCHORVALE LINK"
+},
+"545081": {
+"blk": "11",
+"building": "NORTH VISTA SECONDARY SCHOOL",
+"lat": 1.381131285358019,
+"lon": 103.8991888138857,
+"postal": "545081",
+"street": "RIVERVALE LINK"
+},
+"545083": {
+"blk": "51",
+"building": "COMPASSVALE SECONDARY SCHOOL",
+"lat": 1.396140839520089,
+"lon": 103.899847164494,
+"postal": "545083",
+"street": "COMPASSVALE CRESCENT"
+},
+"545088": {
+"blk": "1",
+"building": "NORTH SPRING PRIMARY SCHOOL",
+"lat": 1.387061464948597,
+"lon": 103.9032026830277,
+"postal": "545088",
+"street": "RIVERVALE STREET"
+},
+"545090": {
+"blk": "10",
+"building": "SENG KANG SECONDARY SCHOOL",
+"lat": 1.38659683143747,
+"lon": 103.898365036709,
+"postal": "545090",
+"street": "COMPASSVALE LANE"
+},
+"545091": {
+"blk": "21",
+"building": "COMPASSVALE PRIMARY SCHOOL",
+"lat": 1.394445296365664,
+"lon": 103.8978122299046,
+"postal": "545091",
+"street": "COMPASSVALE STREET"
+},
+"545092": {
+"blk": "80",
+"building": "RIVERVALE PRIMARY SCHOOL",
+"lat": 1.393409977677617,
+"lon": 103.9045595119971,
+"postal": "545092",
+"street": "RIVERVALE DRIVE"
+},
+"545166": {
+"blk": "21",
+"building": "SENG KANG PRIMARY SCHOOL",
+"lat": 1.389497404224623,
+"lon": 103.8997671120465,
+"postal": "545166",
+"street": "COMPASSVALE WALK"
+},
+"547529": {
+"blk": "2",
+"building": "BOWEN SECONDARY SCHOOL",
+"lat": 1.3703599443621,
+"lon": 103.877659577677,
+"postal": "547529",
+"street": "LORONG NAPIRI"
+},
+"548595": {
+"blk": "62",
+"building": "CHIJ SAINT JOSEPH'S CONVENT",
+"lat": 1.39175222260368,
+"lon": 103.9024649915428,
+"postal": "548595",
+"street": "SENGKANG EAST WAY"
+},
+"549936": {
+"blk": "48",
+"building": "OUTRAM SECONDARY SCHOOL",
+"lat": 1.397750204283463,
+"lon": 103.8912304263114,
+"postal": "549936",
+"street": "ANCHORVALE CRESCENT"
+},
+"555855": {
+"blk": "21",
+"building": "ROSYTH SCHOOL",
+"lat": 1.372890674990646,
+"lon": 103.8750015491733,
+"postal": "555855",
+"street": "SERANGOON NORTH AVENUE 4"
+},
+"555889": {
+"blk": "21",
+"building": "SERANGOON GARDEN SECONDARY SCHOOL",
+"lat": 1.369325704909471,
+"lon": 103.8692703014753,
+"postal": "555889",
+"street": "SERANGOON NORTH AVENUE 1"
+},
+"556094": {
+"blk": "10",
+"building": "PEICAI SECONDARY SCHOOL",
+"lat": 1.359515832222158,
+"lon": 103.8700107490543,
+"postal": "556094",
+"street": "SERANGOON AVENUE 4"
+},
+"556095": {
+"blk": "12",
+"building": "ZHONGHUA PRIMARY SCHOOL",
+"lat": 1.360203297050483,
+"lon": 103.8697624380833,
+"postal": "556095",
+"street": "SERANGOON AVENUE 4"
+},
+"556108": {
+"blk": "15",
+"building": "YANGZHENG PRIMARY SCHOOL",
+"lat": 1.348645758409243,
+"lon": 103.868595527042,
+"postal": "556108",
+"street": "SERANGOON AVENUE 3"
+},
+"556111": {
+"blk": "128",
+"building": "NANYANG JUNIOR COLLEGE",
+"lat": 1.35028314949236,
+"lon": 103.8664987219115,
+"postal": "556111",
+"street": "SERANGOON AVENUE 3"
+},
+"556123": {
+"blk": "13",
+"building": "ZHONGHUA SECONDARY SCHOOL",
+"lat": 1.348407208462093,
+"lon": 103.869430481414,
+"postal": "556123",
+"street": "SERANGOON AVENUE 3"
+},
+"556140": {
+"blk": "24",
+"building": "SAINT GABRIEL'S SECONDARY SCHOOL",
+"lat": 1.346487987321781,
+"lon": 103.876094163287,
+"postal": "556140",
+"street": "SERANGOON AVENUE 1"
+},
+"556742": {
+"blk": "220",
+"building": "SAINT GABRIEL'S PRIMARY SCHOOL",
+"lat": 1.349471926538616,
+"lon": 103.8625610377067,
+"postal": "556742",
+"street": "LORONG CHUAN"
+},
+"558979": {
+"blk": "2C",
+"building": "CHIJ OUR LADY OF GOOD COUNSEL",
+"lat": 1.357429522696155,
+"lon": 103.8640093973725,
+"postal": "558979",
+"street": "BURGHLEY DRIVE"
+},
+"569206": {
+"blk": "10",
+"building": "ANDERSON SECONDARY SCHOOL",
+"lat": 1.374340017011785,
+"lon": 103.8515541070679,
+"postal": "569206",
+"street": "ANG MO KIO STREET 53"
+},
+"569228": {
+"blk": "5",
+"building": "JING SHAN PRIMARY SCHOOL",
+"lat": 1.372232909834984,
+"lon": 103.852132214306,
+"postal": "569228",
+"street": "ANG MO KIO STREET 52"
+},
+"569277": {
+"blk": "1",
+"building": "DEYI SECONDARY SCHOOL",
+"lat": 1.365997025677177,
+"lon": 103.8525457724221,
+"postal": "569277",
+"street": "ANG MO KIO STREET 42"
+},
+"569299": {
+"blk": "1",
+"building": "TECK GHEE PRIMARY SCHOOL",
+"lat": 1.365587820759683,
+"lon": 103.8509571269816,
+"postal": "569299",
+"street": "ANG MO KIO STREET 32"
+},
+"569362": {
+"blk": "6",
+"building": "ANG MO KIO SECONDARY SCHOOL",
+"lat": 1.367337101710713,
+"lon": 103.8421549736715,
+"postal": "569362",
+"street": "ANG MO KIO STREET 22"
+},
+"569384": {
+"blk": "2",
+"building": "MAYFLOWER SECONDARY SCHOOL",
+"lat": 1.368272662097225,
+"lon": 103.8353607268625,
+"postal": "569384",
+"street": "ANG MO KIO STREET 21"
+},
+"569405": {
+"blk": "501",
+"building": "CHIJ SAINT NICHOLAS GIRLS' SCHOOL",
+"lat": 1.373476878789176,
+"lon": 103.8342532694353,
+"postal": "569405",
+"street": "ANG MO KIO STREET 13"
+},
+"569730": {
+"blk": "3",
+"building": "TOWNSVILLE PRIMARY SCHOOL",
+"lat": 1.36003263746623,
+"lon": 103.8538260483272,
+"postal": "569730",
+"street": "ANG MO KIO AVENUE 10"
+},
+"569785": {
+"blk": "19",
+"building": "ANDERSON PRIMARY SCHOOL",
+"lat": 1.384264294367363,
+"lon": 103.8413920811184,
+"postal": "569785",
+"street": "ANG MO KIO AVENUE 9"
+},
+"569845": {
+"blk": "5209",
+"building": "PRESBYTERIAN HIGH SCHOOL",
+"lat": 1.382011942502223,
+"lon": 103.8431493828232,
+"postal": "569845",
+"street": "ANG MO KIO AVENUE 6"
+},
+"569868": {
+"blk": "3063",
+"building": "YIO CHU KANG SECONDARY SCHOOL",
+"lat": 1.377975977409265,
+"lon": 103.8421369635195,
+"postal": "569868",
+"street": "ANG MO KIO AVENUE 5"
+},
+"569878": {
+"blk": "200",
+"building": "MAYFLOWER PRIMARY SCHOOL",
+"lat": 1.376376835476832,
+"lon": 103.8432528037418,
+"postal": "569878",
+"street": "ANG MO KIO AVENUE 5"
+},
+"569920": {
+"blk": "20",
+"building": "ANG MO KIO PRIMARY SCHOOL",
+"lat": 1.369321765846087,
+"lon": 103.839630858752,
+"postal": "569920",
+"street": "ANG MO KIO AVENUE 3"
+},
+"573838": {
+"blk": "2",
+"building": "EUNOIA JUNIOR COLLEGE",
+"lat": 1.362137571835474,
+"lon": 103.8412861691214,
+"postal": "573838",
+"street": "SIN MING PLACE"
+},
+"575566": {
+"blk": "10",
+"building": "PEIRCE SECONDARY SCHOOL",
+"lat": 1.366659446538121,
+"lon": 103.83021606804,
+"postal": "575566",
+"street": "SIN MING WALK"
+},
+"575954": {
+"blk": "1",
+"building": "RAFFLES INSTITUTION (ADMINISTRATIVE CENTRE)",
+"lat": 1.346290450133583,
+"lon": 103.8436202472306,
+"postal": "575954",
+"street": "RAFFLES INSTITUTION LANE"
+},
+"579646": {
+"blk": "100",
+"building": "AI TONG SCHOOL",
+"lat": 1.360583433890406,
+"lon": 103.8330203339857,
+"postal": "579646",
+"street": "BRIGHT HILL DRIVE"
+},
+"579747": {
+"blk": "30",
+"building": "WHITLEY SECONDARY SCHOOL",
+"lat": 1.355052084806503,
+"lon": 103.8425523781361,
+"postal": "579747",
+"street": "BISHAN STREET 24"
+},
+"579767": {
+"blk": "9",
+"building": "CATHOLIC HIGH SCHOOL",
+"lat": 1.354525170657562,
+"lon": 103.8449008048039,
+"postal": "579767",
+"street": "BISHAN STREET 22"
+},
+"579793": {
+"blk": "8",
+"building": "KUO CHUAN PRESBYTERIAN PRIMARY SCHOOL",
+"lat": 1.349398136695366,
+"lon": 103.8550182333104,
+"postal": "579793",
+"street": "BISHAN STREET 13"
+},
+"579795": {
+"blk": "10",
+"building": "KUO CHUAN PRESBYTERIAN SECONDARY SCHOOL",
+"lat": 1.350171299303138,
+"lon": 103.8549837464155,
+"postal": "579795",
+"street": "BISHAN STREET 13"
+},
+"579807": {
+"blk": "8",
+"building": "GUANGYANG SECONDARY SCHOOL",
+"lat": 1.344409435256954,
+"lon": 103.8502121630782,
+"postal": "579807",
+"street": "BISHAN STREET 12"
+},
+"597610": {
+"blk": "7",
+"building": "PEI HWA PRESBYTERIAN PRIMARY SCHOOL",
+"lat": 1.338056346130476,
+"lon": 103.7761064486133,
+"postal": "597610",
+"street": "PEI WAH AVENUE"
+},
+"598112": {
+"blk": "111",
+"building": "BUKIT TIMAH PRIMARY SCHOOL",
+"lat": 1.33729955751691,
+"lon": 103.7668287207205,
+"postal": "598112",
+"street": "LORONG KISMIS"
+},
+"599986": {
+"blk": "11",
+"building": "METHODIST GIRLS' SCHOOL",
+"lat": 1.332948009357135,
+"lon": 103.7833930098286,
+"postal": "599986",
+"street": "BLACKMORE DRIVE"
+},
+"608784": {
+"blk": "698",
+"building": "COMMONWEALTH SECONDARY SCHOOL",
+"lat": 1.319203959348025,
+"lon": 103.745637393049,
+"postal": "608784",
+"street": "WEST COAST ROAD"
+},
+"609476": {
+"blk": "320",
+"building": "JURONG PRIMARY SCHOOL",
+"lat": 1.348438596989479,
+"lon": 103.7331565668572,
+"postal": "609476",
+"street": "JURONG EAST STREET 32"
+},
+"609558": {
+"blk": "158",
+"building": "YUHUA PRIMARY SCHOOL",
+"lat": 1.34280230475034,
+"lon": 103.7411057726437,
+"postal": "609558",
+"street": "JURONG EAST STREET 24"
+},
+"609561": {
+"blk": "561",
+"building": "CREST SECONDARY SCHOOL",
+"lat": 1.343119804507612,
+"lon": 103.742628105304,
+"postal": "609561",
+"street": "JURONG EAST STREET 24"
+},
+"609647": {
+"blk": "65",
+"building": "FUHUA PRIMARY SCHOOL",
+"lat": 1.33650394789626,
+"lon": 103.7361037457481,
+"postal": "609647",
+"street": "JURONG EAST STREET 13"
+},
+"609790": {
+"blk": "202",
+"building": "JURONGVILLE SECONDARY SCHOOL",
+"lat": 1.351288627702855,
+"lon": 103.7289077100888,
+"postal": "609790",
+"street": "JURONG EAST AVENUE 1"
+},
+"618310": {
+"blk": "161",
+"building": "LAKESIDE PRIMARY SCHOOL",
+"lat": 1.338203977042863,
+"lon": 103.718089546664,
+"postal": "618310",
+"street": "CORPORATION WALK"
+},
+"618652": {
+"blk": "31",
+"building": "JURONG SECONDARY SCHOOL",
+"lat": 1.33002032220943,
+"lon": 103.7239529616472,
+"postal": "618652",
+"street": "YUAN CHING ROAD"
+},
+"618654": {
+"blk": "103",
+"building": "YUAN CHING SECONDARY SCHOOL",
+"lat": 1.342006357644682,
+"lon": 103.7208987043702,
+"postal": "618654",
+"street": "YUAN CHING ROAD"
+},
+"648200": {
+"blk": "20",
+"building": "FRONTIER PRIMARY SCHOOL",
+"lat": 1.336412987432344,
+"lon": 103.6997017393095,
+"postal": "648200",
+"street": "JURONG WEST STREET 61"
+},
+"648347": {
+"blk": "31",
+"building": "CORPORATION PRIMARY SCHOOL",
+"lat": 1.350997798725388,
+"lon": 103.7075937243418,
+"postal": "648347",
+"street": "JURONG WEST STREET 24"
+},
+"648348": {
+"blk": "61",
+"building": "JURONG WEST SECONDARY SCHOOL",
+"lat": 1.335256346883231,
+"lon": 103.7020989044422,
+"postal": "648348",
+"street": "JURONG WEST STREET 65"
+},
+"648350": {
+"blk": "11",
+"building": "WESTWOOD SECONDARY SCHOOL",
+"lat": 1.353736985109939,
+"lon": 103.7017721021389,
+"postal": "648350",
+"street": "JURONG WEST STREET 25"
+},
+"648354": {
+"blk": "11",
+"building": "BOON LAY SECONDARY SCHOOL",
+"lat": 1.34272216334335,
+"lon": 103.7018914539119,
+"postal": "648354",
+"street": "JURONG WEST STREET 65"
+},
+"648368": {
+"blk": "30",
+"building": "JURONG WEST PRIMARY SCHOOL",
+"lat": 1.33917519796104,
+"lon": 103.6988037322437,
+"postal": "648368",
+"street": "JURONG WEST STREET 61"
+},
+"649036": {
+"blk": "5",
+"building": "XINGNAN PRIMARY SCHOOL",
+"lat": 1.342547448776947,
+"lon": 103.6879502521022,
+"postal": "649036",
+"street": "JURONG WEST STREET 91"
+},
+"649038": {
+"blk": "33",
+"building": "JUYING SECONDARY SCHOOL",
+"lat": 1.338722773413297,
+"lon": 103.6873102645743,
+"postal": "649038",
+"street": "JURONG WEST STREET 91"
+},
+"649188": {
+"blk": "1",
+"building": "WESTWOOD PRIMARY SCHOOL",
+"lat": 1.347184566063761,
+"lon": 103.7005342097801,
+"postal": "649188",
+"street": "JURONG WEST STREET 73"
+},
+"649223": {
+"blk": "1",
+"building": "WEST GROVE PRIMARY SCHOOL",
+"lat": 1.344879056001406,
+"lon": 103.6992863605808,
+"postal": "649223",
+"street": "JURONG WEST STREET 72"
+},
+"649295": {
+"blk": "6",
+"building": "RULANG PRIMARY SCHOOL",
+"lat": 1.346738688890966,
+"lon": 103.7184579554868,
+"postal": "649295",
+"street": "JURONG WEST STREET 52"
+},
+"649332": {
+"blk": "8",
+"building": "SHUQUN PRIMARY SCHOOL",
+"lat": 1.347653114316325,
+"lon": 103.7215237133784,
+"postal": "649332",
+"street": "JURONG WEST STREET 51"
+},
+"649371": {
+"blk": "60",
+"building": "HUA YI SECONDARY SCHOOL",
+"lat": 1.352343654883408,
+"lon": 103.7218323201689,
+"postal": "649371",
+"street": "JURONG WEST STREET 42"
+},
+"649406": {
+"blk": "35",
+"building": "YUHUA SECONDARY SCHOOL",
+"lat": 1.347186268769677,
+"lon": 103.7226872358383,
+"postal": "649406",
+"street": "JURONG WEST STREET 41"
+},
+"649410": {
+"blk": "5",
+"building": "FUHUA SECONDARY SCHOOL",
+"lat": 1.347014089137569,
+"lon": 103.7265208983193,
+"postal": "649410",
+"street": "JURONG WEST STREET 41"
+},
+"649930": {
+"blk": "20",
+"building": "BOON LAY GARDEN PRIMARY SCHOOL",
+"lat": 1.343178537933179,
+"lon": 103.7132808894514,
+"postal": "649930",
+"street": "BOON LAY DRIVE"
+},
+"649961": {
+"blk": "6",
+"building": "RIVER VALLEY HIGH SCHOOL",
+"lat": 1.344078011497243,
+"lon": 103.7090221564361,
+"postal": "649961",
+"street": "BOON LAY AVENUE"
+},
+"658962": {
+"blk": "50",
+"building": "BUKIT BATOK SECONDARY SCHOOL",
+"lat": 1.348491110790525,
+"lon": 103.7408737048192,
+"postal": "658962",
+"street": "BUKIT BATOK WEST AVENUE 8"
+},
+"658965": {
+"blk": "60",
+"building": "MILLENNIA INSTITUTE",
+"lat": 1.350319392009867,
+"lon": 103.7415935776833,
+"postal": "658965",
+"street": "BUKIT BATOK WEST AVENUE 8"
+},
+"659163": {
+"blk": "30",
+"building": "PRINCESS ELIZABETH PRIMARY SCHOOL",
+"lat": 1.349203512653009,
+"lon": 103.7410196447094,
+"postal": "659163",
+"street": "BUKIT BATOK WEST AVENUE 3"
+},
+"659204": {
+"blk": "21",
+"building": "DUNEARN SECONDARY SCHOOL",
+"lat": 1.363579007928712,
+"lon": 103.7447210910693,
+"postal": "659204",
+"street": "BUKIT BATOK WEST AVENUE 2"
+},
+"659243": {
+"blk": "2",
+"building": "LIANHUA PRIMARY SCHOOL",
+"lat": 1.354241911272948,
+"lon": 103.7541658287112,
+"postal": "659243",
+"street": "BUKIT BATOK STREET 52"
+},
+"659250": {
+"blk": "10",
+"building": "HILLGROVE SECONDARY SCHOOL",
+"lat": 1.352735766159136,
+"lon": 103.7529864883989,
+"postal": "659250",
+"street": "BUKIT BATOK STREET 52"
+},
+"659322": {
+"blk": "3",
+"building": "SWISS COTTAGE SECONDARY SCHOOL",
+"lat": 1.364717426974759,
+"lon": 103.750396136688,
+"postal": "659322",
+"street": "BUKIT BATOK STREET 34"
+},
+"659401": {
+"blk": "30",
+"building": "SAINT ANTHONY'S PRIMARY SCHOOL",
+"lat": 1.364119484758337,
+"lon": 103.7492519190488,
+"postal": "659401",
+"street": "BUKIT BATOK STREET 32"
+},
+"659441": {
+"blk": "35",
+"building": "DAZHONG PRIMARY SCHOOL",
+"lat": 1.359179744727699,
+"lon": 103.7484721078394,
+"postal": "659441",
+"street": "BUKIT BATOK STREET 31"
+},
+"659633": {
+"blk": "16",
+"building": "BUKIT VIEW SECONDARY SCHOOL",
+"lat": 1.345733055429413,
+"lon": 103.7522265939839,
+"postal": "659633",
+"street": "BUKIT BATOK STREET 21"
+},
+"659634": {
+"blk": "18",
+"building": "BUKIT VIEW PRIMARY SCHOOL",
+"lat": 1.345860547886968,
+"lon": 103.75366641455,
+"postal": "659634",
+"street": "BUKIT BATOK STREET 21"
+},
+"659762": {
+"blk": "90",
+"building": "KEMING PRIMARY SCHOOL",
+"lat": 1.345528499608757,
+"lon": 103.7564493993506,
+"postal": "659762",
+"street": "BUKIT BATOK EAST AVENUE 6"
+},
+"677737": {
+"blk": "61",
+"building": "WEST SPRING SECONDARY SCHOOL",
+"lat": 1.387822833037825,
+"lon": 103.7601288401548,
+"postal": "677737",
+"street": "SENJA ROAD"
+},
+"677742": {
+"blk": "31",
+"building": "WEST VIEW PRIMARY SCHOOL",
+"lat": 1.3836758200336,
+"lon": 103.7602404343173,
+"postal": "677742",
+"street": "SENJA ROAD"
+},
+"677744": {
+"blk": "11",
+"building": "GREENRIDGE PRIMARY SCHOOL",
+"lat": 1.385889219369218,
+"lon": 103.7677944692579,
+"postal": "677744",
+"street": "JELAPANG ROAD"
+},
+"678117": {
+"blk": "622",
+"building": "BOYS' TOWN SINGAPORE",
+"lat": 1.369162952815365,
+"lon": 103.767937546001,
+"postal": "678117",
+"street": "UPPER BUKIT TIMAH ROAD"
+},
+"678972": {
+"blk": "31",
+"building": "GREENRIDGE SECONDARY SCHOOL",
+"lat": 1.375600053443009,
+"lon": 103.7639989140813,
+"postal": "678972",
+"street": "GANGSA ROAD"
+},
+"679002": {
+"blk": "9",
+"building": "ZHENGHUA PRIMARY SCHOOL",
+"lat": 1.379548875122303,
+"lon": 103.7693135217514,
+"postal": "679002",
+"street": "FAJAR ROAD"
+},
+"679287": {
+"blk": "4",
+"building": "CHIJ OUR LADY QUEEN OF PEACE",
+"lat": 1.366603668560997,
+"lon": 103.7674122046017,
+"postal": "679287",
+"street": "CHESTNUT DRIVE"
+},
+"679676": {
+"blk": "109",
+"building": "BUKIT PANJANG PRIMARY SCHOOL",
+"lat": 1.373621793024374,
+"lon": 103.7693749040251,
+"postal": "679676",
+"street": "CASHEW ROAD"
+},
+"679697": {
+"blk": "30",
+"building": "ASSUMPTION PATHWAY SCHOOL",
+"lat": 1.369670704322713,
+"lon": 103.7659591305809,
+"postal": "679697",
+"street": "CASHEW ROAD"
+},
+"679944": {
+"blk": "36",
+"building": "BEACON PRIMARY SCHOOL",
+"lat": 1.383949362118238,
+"lon": 103.7736320229752,
+"postal": "679944",
+"street": "BUKIT PANJANG RING ROAD"
+},
+"679946": {
+"blk": "60",
+"building": "WEST SPRING PRIMARY SCHOOL",
+"lat": 1.389441458989443,
+"lon": 103.7661957118344,
+"postal": "679946",
+"street": "BUKIT PANJANG RING ROAD"
+},
+"679962": {
+"blk": "62",
+"building": "ZHENGHUA SECONDARY SCHOOL",
+"lat": 1.388365834153536,
+"lon": 103.7655106385263,
+"postal": "679962",
+"street": "BUKIT PANJANG RING ROAD"
+},
+"688258": {
+"blk": "21",
+"building": "JURONG PIONEER JUNIOR COLLEGE",
+"lat": 1.384374064107325,
+"lon": 103.7543746151894,
+"postal": "688258",
+"street": "TECK WHYE WALK"
+},
+"688261": {
+"blk": "11",
+"building": "TECK WHYE PRIMARY SCHOOL",
+"lat": 1.383649968344577,
+"lon": 103.7532918570159,
+"postal": "688261",
+"street": "TECK WHYE WALK"
+},
+"688268": {
+"blk": "21",
+"building": "UNITY PRIMARY SCHOOL",
+"lat": 1.402854818772471,
+"lon": 103.746822625758,
+"postal": "688268",
+"street": "CHOA CHU KANG CRESCENT"
+},
+"688848": {
+"blk": "31",
+"building": "CHUA CHU KANG SECONDARY SCHOOL",
+"lat": 1.383334226370742,
+"lon": 103.7551032758298,
+"postal": "688848",
+"street": "TECK WHYE CRESCENT"
+},
+"689100": {
+"blk": "10",
+"building": "YEW TEE PRIMARY SCHOOL",
+"lat": 1.396766009050365,
+"lon": 103.7509859673458,
+"postal": "689100",
+"street": "CHOA CHU KANG STREET 64"
+},
+"689143": {
+"blk": "20",
+"building": "UNITY SECONDARY SCHOOL",
+"lat": 1.400015241194411,
+"lon": 103.7460209148292,
+"postal": "689143",
+"street": "CHOA CHU KANG STREET 62"
+},
+"689189": {
+"blk": "11",
+"building": "KRANJI PRIMARY SCHOOL",
+"lat": 1.393560504971042,
+"lon": 103.7473627209389,
+"postal": "689189",
+"street": "CHOA CHU KANG STREET 54"
+},
+"689285": {
+"blk": "11",
+"building": "DE LA SALLE SCHOOL",
+"lat": 1.394707829639912,
+"lon": 103.7432018128304,
+"postal": "689285",
+"street": "CHOA CHU KANG STREET 52"
+},
+"689333": {
+"blk": "61",
+"building": "KRANJI SECONDARY SCHOOL",
+"lat": 1.390051098713108,
+"lon": 103.7411906648444,
+"postal": "689333",
+"street": "CHOA CHU KANG STREET 51"
+},
+"689621": {
+"blk": "50",
+"building": "REGENT SECONDARY SCHOOL",
+"lat": 1.393279083356832,
+"lon": 103.7510344115285,
+"postal": "689621",
+"street": "CHOA CHU KANG NORTH 5"
+},
+"689762": {
+"blk": "6",
+"building": "SOUTH VIEW PRIMARY SCHOOL",
+"lat": 1.381666643897507,
+"lon": 103.7462758460104,
+"postal": "689762",
+"street": "CHOA CHU KANG CENTRAL"
+},
+"689809": {
+"blk": "7",
+"building": "BUKIT PANJANG GOVERNMENT HIGH SCHOOL",
+"lat": 1.382242433600432,
+"lon": 103.7383612218687,
+"postal": "689809",
+"street": "CHOA CHU KANG AVENUE 4"
+},
+"689814": {
+"blk": "3",
+"building": "CONCORD PRIMARY SCHOOL",
+"lat": 1.380008061972414,
+"lon": 103.7362254407264,
+"postal": "689814",
+"street": "CHOA CHU KANG AVENUE 4"
+},
+"689905": {
+"blk": "20",
+"building": "CHUA CHU KANG PRIMARY SCHOOL",
+"lat": 1.377758900933685,
+"lon": 103.7418329174204,
+"postal": "689905",
+"street": "CHOA CHU KANG AVENUE 2"
+},
+"699915": {
+"blk": "80",
+"building": "PIONEER PRIMARY SCHOOL",
+"lat": 1.354425929307369,
+"lon": 103.7327909201966,
+"postal": "699915",
+"street": "TENGAH GARDEN AVENUE"
+},
+"737758": {
+"blk": "1",
+"building": "SPECTRA SECONDARY SCHOOL",
+"lat": 1.4370375078996,
+"lon": 103.8041004674866,
+"postal": "737758",
+"street": "WOODLANDS DRIVE 64"
+},
+"737803": {
+"blk": "110",
+"building": "RIVERSIDE PRIMARY SCHOOL",
+"lat": 1.447047342537201,
+"lon": 103.801831963297,
+"postal": "737803",
+"street": "WOODLANDS CRESCENT"
+},
+"737888": {
+"blk": "80",
+"building": "INNOVA PRIMARY SCHOOL",
+"lat": 1.42896700684852,
+"lon": 103.7906075391852,
+"postal": "737888",
+"street": "WOODLANDS DRIVE 17"
+},
+"737913": {
+"blk": "1",
+"building": "SINGAPORE SPORTS SCHOOL",
+"lat": 1.426411405563434,
+"lon": 103.7894447939508,
+"postal": "737913",
+"street": "CHAMPIONS WAY"
+},
+"737916": {
+"blk": "31",
+"building": "ADMIRALTY SECONDARY SCHOOL",
+"lat": 1.445890689109919,
+"lon": 103.8023981965959,
+"postal": "737916",
+"street": "WOODLANDS CRESCENT"
+},
+"737924": {
+"blk": "20",
+"building": "CHRIST CHURCH SECONDARY SCHOOL",
+"lat": 1.426567809014548,
+"lon": 103.7934511052413,
+"postal": "737924",
+"street": "WOODLANDS DRIVE 17"
+},
+"737942": {
+"blk": "11",
+"building": "GREENWOOD PRIMARY SCHOOL",
+"lat": 1.439899583317834,
+"lon": 103.8047255873839,
+"postal": "737942",
+"street": "WOODLANDS DRIVE 62"
+},
+"738079": {
+"blk": "2",
+"building": "WOODGROVE PRIMARY SCHOOL",
+"lat": 1.433103401689676,
+"lon": 103.7906044376122,
+"postal": "738079",
+"street": "WOODLANDS DRIVE 14"
+},
+"738240": {
+"blk": "11",
+"building": "WOODLANDS RING PRIMARY SCHOOL",
+"lat": 1.434952293158581,
+"lon": 103.7974357331442,
+"postal": "738240",
+"street": "WOODLANDS RING ROAD"
+},
+"738489": {
+"blk": "11",
+"building": "EVERGREEN SECONDARY SCHOOL",
+"lat": 1.441491312737382,
+"lon": 103.794137756171,
+"postal": "738489",
+"street": "WOODLANDS STREET 83"
+},
+"738524": {
+"blk": "3",
+"building": "RIVERSIDE SECONDARY SCHOOL",
+"lat": 1.441101571391271,
+"lon": 103.7883082364092,
+"postal": "738524",
+"street": "WOODLANDS STREET 81"
+},
+"738525": {
+"blk": "5",
+"building": "QIHUA PRIMARY SCHOOL",
+"lat": 1.4420359661233,
+"lon": 103.7883397568976,
+"postal": "738525",
+"street": "WOODLANDS STREET 81"
+},
+"738853": {
+"blk": "10",
+"building": "WOODLANDS PRIMARY SCHOOL",
+"lat": 1.436551085942318,
+"lon": 103.7915705465082,
+"postal": "738853",
+"street": "WOODLANDS DRIVE 50"
+},
+"738907": {
+"blk": "11",
+"building": "ADMIRALTY PRIMARY SCHOOL",
+"lat": 1.442634790331114,
+"lon": 103.800040119743,
+"postal": "738907",
+"street": "WOODLANDS CIRCLE"
+},
+"738908": {
+"blk": "31",
+"building": "EVERGREEN PRIMARY SCHOOL",
+"lat": 1.444153328247356,
+"lon": 103.7945777877569,
+"postal": "738908",
+"street": "WOODLANDS CIRCLE"
+},
+"738927": {
+"blk": "31",
+"building": "MARSILING PRIMARY SCHOOL",
+"lat": 1.43383904037059,
+"lon": 103.7736430138458,
+"postal": "738927",
+"street": "WOODLANDS CENTRE ROAD"
+},
+"738990": {
+"blk": "3",
+"building": "WOODGROVE SECONDARY SCHOOL",
+"lat": 1.428318281370131,
+"lon": 103.7960475853894,
+"postal": "738990",
+"street": "WOODLANDS AVENUE 6"
+},
+"739062": {
+"blk": "21",
+"building": "WOODLANDS RING SECONDARY SCHOOL (TILL DEC 2028)",
+"lat": 1.43070452883799,
+"lon": 103.7776257485383,
+"postal": "739062",
+"street": "WOODLANDS AVENUE 1"
+},
+"739063": {
+"blk": "23",
+"building": "FUCHUN PRIMARY SCHOOL",
+"lat": 1.430479908101254,
+"lon": 103.7781929442981,
+"postal": "739063",
+"street": "WOODLANDS AVENUE 1"
+},
+"739067": {
+"blk": "61",
+"building": "SI LING PRIMARY SCHOOL",
+"lat": 1.432409357325257,
+"lon": 103.786035065192,
+"postal": "739067",
+"street": "WOODLANDS AVENUE 1"
+},
+"739110": {
+"blk": "12",
+"building": "MARSILING SECONDARY SCHOOL",
+"lat": 1.436644247699553,
+"lon": 103.7760080904535,
+"postal": "739110",
+"street": "MARSILING ROAD"
+},
+"739111": {
+"blk": "11",
+"building": "WOODLANDS SECONDARY SCHOOL",
+"lat": 1.439121223055122,
+"lon": 103.7745864105408,
+"postal": "739111",
+"street": "MARSILING ROAD"
+},
+"757521": {
+"blk": "10",
+"building": "ENDEAVOUR PRIMARY SCHOOL",
+"lat": 1.454038374993021,
+"lon": 103.8174362317305,
+"postal": "757521",
+"street": "ADMIRALTY LINK"
+},
+"757622": {
+"blk": "61",
+"building": "NORTHOAKS PRIMARY SCHOOL",
+"lat": 1.45660782030104,
+"lon": 103.814196981329,
+"postal": "757622",
+"street": "SEMBAWANG DRIVE"
+},
+"757699": {
+"blk": "51",
+"building": "CANBERRA SECONDARY SCHOOL",
+"lat": 1.453190863159718,
+"lon": 103.8142035838178,
+"postal": "757699",
+"street": "SEMBAWANG DRIVE"
+},
+"757702": {
+"blk": "10",
+"building": "WELLINGTON PRIMARY SCHOOL",
+"lat": 1.451920191554766,
+"lon": 103.8223037190938,
+"postal": "757702",
+"street": "WELLINGTON CIRCLE"
+},
+"757704": {
+"blk": "30",
+"building": "SEMBAWANG SECONDARY SCHOOL",
+"lat": 1.445315021313872,
+"lon": 103.8168432581173,
+"postal": "757704",
+"street": "SEMBAWANG CRESCENT"
+},
+"757714": {
+"blk": "21",
+"building": "CANBERRA PRIMARY SCHOOL",
+"lat": 1.451250243715436,
+"lon": 103.8158588589283,
+"postal": "757714",
+"street": "ADMIRALTY DRIVE"
+},
+"757715": {
+"blk": "10",
+"building": "SEMBAWANG PRIMARY SCHOOL",
+"lat": 1.445046762056599,
+"lon": 103.82102212387,
+"postal": "757715",
+"street": "SEMBAWANG DRIVE"
+},
+"768454": {
+"blk": "10",
+"building": "ORCHID PARK SECONDARY SCHOOL",
+"lat": 1.415320327796348,
+"lon": 103.8378592413427,
+"postal": "768454",
+"street": "YISHUN STREET 81"
+},
+"768515": {
+"blk": "2",
+"building": "JIEMIN PRIMARY SCHOOL",
+"lat": 1.427688476652264,
+"lon": 103.8304254900925,
+"postal": "768515",
+"street": "YISHUN STREET 71"
+},
+"768516": {
+"blk": "4",
+"building": "YISHUN SECONDARY SCHOOL",
+"lat": 1.428133242760868,
+"lon": 103.8287643166788,
+"postal": "768516",
+"street": "YISHUN STREET 71"
+},
+"768547": {
+"blk": "11",
+"building": "CHUNG CHENG HIGH SCHOOL (YISHUN)",
+"lat": 1.419226035861755,
+"lon": 103.8373907828488,
+"postal": "768547",
+"street": "YISHUN STREET 61"
+},
+"768578": {
+"blk": "3",
+"building": "NORTHLAND SECONDARY SCHOOL",
+"lat": 1.435801833626377,
+"lon": 103.8401046877841,
+"postal": "768578",
+"street": "YISHUN STREET 22"
+},
+"768610": {
+"blk": "6",
+"building": "YISHUN TOWN SECONDARY SCHOOL",
+"lat": 1.432321567173857,
+"lon": 103.8380942263609,
+"postal": "768610",
+"street": "YISHUN STREET 21"
+},
+"768611": {
+"blk": "8",
+"building": "XISHAN PRIMARY SCHOOL",
+"lat": 1.433471869250645,
+"lon": 103.8377553194475,
+"postal": "768611",
+"street": "YISHUN STREET 21"
+},
+"768643": {
+"blk": "10",
+"building": "AHMAD IBRAHIM PRIMARY SCHOOL",
+"lat": 1.433152715435181,
+"lon": 103.8329424010853,
+"postal": "768643",
+"street": "YISHUN STREET 11"
+},
+"768675": {
+"blk": "3",
+"building": "YISHUN INNOVA JUNIOR COLLEGE",
+"lat": 1.424266925723368,
+"lon": 103.8300317114899,
+"postal": "768675",
+"street": "YISHUN RING ROAD"
+},
+"768679": {
+"blk": "500",
+"building": "YISHUN PRIMARY SCHOOL",
+"lat": 1.433386029756746,
+"lon": 103.8340871159143,
+"postal": "768679",
+"street": "YISHUN RING ROAD"
+},
+"768687": {
+"blk": "651",
+"building": "PEIYING PRIMARY SCHOOL",
+"lat": 1.417233396959044,
+"lon": 103.8304170906976,
+"postal": "768687",
+"street": "YISHUN RING ROAD"
+},
+"768689": {
+"blk": "901",
+"building": "NAVAL BASE SECONDARY SCHOOL",
+"lat": 1.419378816204425,
+"lon": 103.8310503902469,
+"postal": "768689",
+"street": "YISHUN RING ROAD"
+},
+"768692": {
+"blk": "585",
+"building": "NORTHBROOKS SECONDARY SCHOOL",
+"lat": 1.420812850206535,
+"lon": 103.8451473325277,
+"postal": "768692",
+"street": "YISHUN RING ROAD"
+},
+"768857": {
+"blk": "21",
+"building": "HUAMIN PRIMARY SCHOOL",
+"lat": 1.426972845129362,
+"lon": 103.8442402265639,
+"postal": "768857",
+"street": "YISHUN AVENUE 11"
+},
+"768928": {
+"blk": "751",
+"building": "AHMAD IBRAHIM SECONDARY SCHOOL",
+"lat": 1.436059753688065,
+"lon": 103.8297186900766,
+"postal": "768928",
+"street": "YISHUN AVENUE 7"
+},
+"768959": {
+"blk": "170",
+"building": "CHONGFU SCHOOL",
+"lat": 1.438395628970071,
+"lon": 103.8393091738164,
+"postal": "768959",
+"street": "YISHUN AVENUE 6"
+},
+"768960": {
+"blk": "210",
+"building": "NORTH VIEW PRIMARY SCHOOL",
+"lat": 1.427523271937279,
+"lon": 103.8481907878688,
+"postal": "768960",
+"street": "YISHUN AVENUE 6"
+},
+"769026": {
+"blk": "15",
+"building": "NORTHLAND PRIMARY SCHOOL",
+"lat": 1.420969899189534,
+"lon": 103.840928424929,
+"postal": "769026",
+"street": "YISHUN AVENUE 4"
+},
+"769028": {
+"blk": "7",
+"building": "NAVAL BASE PRIMARY SCHOOL",
+"lat": 1.416306631593873,
+"lon": 103.8387940772327,
+"postal": "769028",
+"street": "YISHUN AVENUE 4"
+},
+"797538": {
+"blk": "70",
+"building": "FERN GREEN PRIMARY SCHOOL",
+"lat": 1.397269660504794,
+"lon": 103.8803303056833,
+"postal": "797538",
+"street": "FERNVALE LINK"
+},
+"797636": {
+"blk": "15",
+"building": "SENGKANG GREEN PRIMARY SCHOOL",
+"lat": 1.39284606680478,
+"lon": 103.8752176664857,
+"postal": "797636",
+"street": "FERNVALE ROAD"
+},
+"797701": {
+"blk": "1",
+"building": "FERNVALE PRIMARY SCHOOL",
+"lat": 1.390302279637964,
+"lon": 103.874445458032,
+"postal": "797701",
+"street": "FERNVALE LANE"
+},
+"797702": {
+"blk": "21",
+"building": "PEI HWA SECONDARY SCHOOL",
+"lat": 1.390375049932347,
+"lon": 103.8784617453386,
+"postal": "797702",
+"street": "FERNVALE LINK"
+},
+"828671": {
+"blk": "30",
+"building": "NORTHSHORE PRIMARY SCHOOL",
+"lat": 1.418138033366677,
+"lon": 103.9044169097418,
+"postal": "828671",
+"street": "NORTHSHORE DRIVE"
+},
+"828674": {
+"blk": "52",
+"building": "PUNGGOL COVE PRIMARY SCHOOL",
+"lat": 1.411599232730683,
+"lon": 103.8988039211635,
+"postal": "828674",
+"street": "SUMANG WALK"
+},
+"828676": {
+"blk": "8",
+"building": "YUSOF ISHAK SECONDARY SCHOOL",
+"lat": 1.406937024581786,
+"lon": 103.8962751495709,
+"postal": "828676",
+"street": "SUMANG WALK"
+},
+"828716": {
+"blk": "71",
+"building": "OASIS PRIMARY SCHOOL",
+"lat": 1.404624132007935,
+"lon": 103.9111206006377,
+"postal": "828716",
+"street": "EDGEFIELD PLAINS"
+},
+"828728": {
+"blk": "49",
+"building": "VALOUR PRIMARY SCHOOL",
+"lat": 1.406835702153197,
+"lon": 103.899078139493,
+"postal": "828728",
+"street": "PUNGGOL CENTRAL"
+},
+"828772": {
+"blk": "98",
+"building": "PUNGGOL GREEN PRIMARY SCHOOL",
+"lat": 1.401872206432952,
+"lon": 103.8988013303018,
+"postal": "828772",
+"street": "PUNGGOL WALK"
+},
+"828802": {
+"blk": "70",
+"building": "WATERWAY PRIMARY SCHOOL",
+"lat": 1.398828006265785,
+"lon": 103.9186215815555,
+"postal": "828802",
+"street": "PUNGGOL DRIVE"
+},
+"828814": {
+"blk": "36",
+"building": "EDGEFIELD SECONDARY SCHOOL",
+"lat": 1.400593099818258,
+"lon": 103.9026873854646,
+"postal": "828814",
+"street": "PUNGGOL FIELD"
+},
+"828819": {
+"blk": "61",
+"building": "HORIZON PRIMARY SCHOOL",
+"lat": 1.399550034492005,
+"lon": 103.9134048556651,
+"postal": "828819",
+"street": "EDGEDALE PLAINS"
+},
+"828845": {
+"blk": "9",
+"building": "PUNGGOL VIEW PRIMARY SCHOOL",
+"lat": 1.405145826479627,
+"lon": 103.9051563713755,
+"postal": "828845",
+"street": "PUNGGOL PLACE"
+},
+"828848": {
+"blk": "50",
+"building": "GREENDALE PRIMARY SCHOOL",
+"lat": 1.39648195114255,
+"lon": 103.9123346207095,
+"postal": "828848",
+"street": "EDGEDALE PLAINS"
+},
+"828866": {
+"blk": "51",
+"building": "GREENDALE SECONDARY SCHOOL",
+"lat": 1.396960199368946,
+"lon": 103.9117001408394,
+"postal": "828866",
+"street": "EDGEDALE PLAINS"
+},
+"828867": {
+"blk": "21",
+"building": "MEE TOH SCHOOL",
+"lat": 1.394618453859209,
+"lon": 103.9085894942275,
+"postal": "828867",
+"street": "EDGEDALE PLAINS"
+},
+"828869": {
+"blk": "41",
+"building": "EDGEFIELD PRIMARY SCHOOL",
+"lat": 1.400091395109958,
+"lon": 103.907847599114,
+"postal": "828869",
+"street": "EDGEFIELD PLAINS"
+},
+"828870": {
+"blk": "51",
+"building": "PUNGGOL SECONDARY SCHOOL",
+"lat": 1.402057384213998,
+"lon": 103.9092137064815,
+"postal": "828870",
+"street": "EDGEFIELD PLAINS"
+},
+"ANGLICAN HIGH SCHOOL": {
+"blk": "600",
+"building": "ANGLICAN HIGH SCHOOL",
+"lat": 1.331181079269668,
+"lon": 103.9418534656311,
+"postal": "487012",
+"street": "UPPER CHANGI ROAD"
+},
+"ASSUMPTION ENGLISH SCHOOL": {
+"blk": "622",
+"building": "ASSUMPTION ENGLISH SCHOOL",
+"lat": 1.368381606628573,
+"lon": 103.766687526556,
+"postal": "678117",
+"street": "UPPER BUKIT TIMAH ROAD"
+},
+"SCHOOL OF THE ARTS, SINGAPORE": {}
+}

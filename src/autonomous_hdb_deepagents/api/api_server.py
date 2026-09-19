@@ -1,6 +1,3 @@
-import sys, os
-sys.path.append(os.path.abspath("src"))
-
 from fastapi import FastAPI
 from pydantic import BaseModel
 from autonomous_hdb_deepagents.agent.cli import run_cli
@@ -15,6 +12,6 @@ def health():
     return {"status": "ok"}
 
 @app.post("/query")
-async def query(req: QueryRequest):
+async def query(req: QueryRequest) -> dict:
     response = await run_cli(req.query)
     return {"response": response}

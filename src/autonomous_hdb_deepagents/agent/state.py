@@ -15,3 +15,12 @@ class PipelineState(BaseModel):
     max_price: Optional[int] = None
     mrt_radius: Optional[int] = None
     mrt_station: Optional[str] = None
+
+    # Valuation horizon (extracted from intent, e.g. "value in 2028")
+    # Defaults to current year/month in valuation_node if not set.
+    target_year: Optional[int] = None
+    target_month: Optional[int] = None
+
+    # Aggregate of xgb_valuation across returned flats (min/median/max
+    # estimate, model metadata, count of flats valued). Set by valuation_node.
+    valuation_summary: Optional[Dict] = None

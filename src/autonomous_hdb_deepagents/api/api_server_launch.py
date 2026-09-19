@@ -1,21 +1,29 @@
+"""
+api_server_launch.py
+---------------------
+Dev-only launcher: runs the FastAPI app with auto-reload on source changes.
+
+For production/Docker, start.sh runs uvicorn directly without reload --
+reload=True spawns a StatReload subprocess that restarts the whole app on
+every source edit, which is convenient for local development but not what
+you want in a container.
+
+Windows note: uvicorn's StatReload sends the running server a shutdown signal
+across processes to restart it. Starlette's lifespan handler logs that as an
+ERROR-level CancelledError/KeyboardInterrupt traceback even on a successful
+reload -- you'll see "Application startup complete." print a second time
+right after it, which is the real signal the reload actually worked. This is
+uvicorn's own reload cycle, not a crash in this app; see
+https://github.com/encode/uvicorn/issues/1579.
+"""
+
 import os
-import sys
 
-# ---------------------------------------
-# FORCE PYTHONPATH TO INCLUDE ./src
-# ---------------------------------------
-BASE = os.path.dirname(os.path.abspath(__file__))          # .../api
-ROOT = os.path.abspath(os.path.join(BASE, ".."))           # .../autonomous-hdb-deepagents
-SRC = os.path.join(ROOT, "src")
-
-sys.path.insert(0, SRC)
-
-print(">>> PYTHONPATH injected:", sys.path)
-
-# ---------------------------------------
-# Run Uvicorn with RELOAD
-# ---------------------------------------
 import uvicorn
+
+_THIS_DIR = os.path.dirname(os.path.abspath(__file__))            # .../api
+REPO_ROOT = os.path.abspath(os.path.join(_THIS_DIR, "..", "..", ".."))
+SRC = os.path.join(REPO_ROOT, "src")
 
 if __name__ == "__main__":
     uvicorn.run(
@@ -23,5 +31,8 @@ if __name__ == "__main__":
         host="127.0.0.1",
         port=8000,
         reload=True,
-        reload_dirs=[SRC, ROOT],
+        # Only the package source, not the whole repo -- the seed CSVs in
+        # db/init/data alone are ~90 MB and would make every save on a
+        # dependency get StatReload scanning them too.
+        reload_dirs=[SRC],
     )

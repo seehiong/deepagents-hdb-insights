@@ -32,9 +32,9 @@ TOWN_CODE_MAP = {
     "YS": "YISHUN",
 }
 
-async def mrt_resolve_node(state: PipelineState):
+async def mrt_resolve_node(state: PipelineState) -> PipelineState:
     if not state.mrt_station:
-        print("[MRT-RESOLVE] No MRT station → skip")
+        print("[MRT-RESOLVE] No MRT station -> skip")
         return state
 
     tools = await load_tools()
@@ -49,7 +49,7 @@ async def mrt_resolve_node(state: PipelineState):
         except: res = []
 
     if not res:
-        print("[MRT-RESOLVE] No results → skip")
+        print("[MRT-RESOLVE] No results -> skip")
         return state
 
     best = res[0]
@@ -57,7 +57,7 @@ async def mrt_resolve_node(state: PipelineState):
     resolved = TOWN_CODE_MAP.get(town_code)
 
     if resolved:
-        print(f"[MRT-RESOLVE] {town_code} → {resolved}")
+        print(f"[MRT-RESOLVE] {town_code} -> {resolved}")
         state.town = resolved
 
     return state

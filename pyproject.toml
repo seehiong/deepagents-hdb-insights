@@ -8,22 +8,35 @@ version = "0.1.0"
 description = "Autonomous DeepAgent for HDB resale & MRT geospatial analysis"
 requires-python = ">=3.11"
 dependencies = [
-    "deepagents",
-    "langchain-core",
-    "langchain-openai",
-    "langgraph",
-    "toolbox-langchain",
-    "pydantic",
+    "deepagents>=0.2.8",
+    "langchain-core>=1.1.1",
+    "langchain-openai>=1.1.0",
+    "langgraph>=1.0.4",
+    "pydantic>=2.12.4",
     "watchdog>=6.0.0",
     "uvicorn>=0.38.0",
     "fastapi>=0.124.0",
     "gradio>=6.0.2",
+    # XGBoost valuation node (mirrors hdb-price-predictor inference)
+    "xgboost>=2.0.0",
+    "numpy>=1.26.0",
+    # Loads .env for every entry point (agent/config.py). Not dev-only: a
+    # plain `uv run` without this installed silently skips .env and falls
+    # back to the OpenRouter default, which looks like a routing bug rather
+    # than a missing dependency.
+    "python-dotenv>=1.2.1",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "python-dotenv",
+    "pytest>=8.0.0",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Model-parity tests need the sibling hdb-price-predictor checkout; they skip
+# themselves when it is absent so the suite still runs in a bare clone.
+markers = ["model: requires the trained XGBoost model"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/autonomous_hdb_deepagents"]

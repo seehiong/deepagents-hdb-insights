@@ -1,0 +1,59 @@
+# Keep secrets, bulk data and host-specific state out of the build context.
+#
+# Without this the context is ~100 MB and carries .env into the image. The
+# compose file mounts db/init/data and the sibling models/ read-only at run
+# time, so neither needs to be baked in -- refreshing data is a restart rather
+# than a rebuild.
+
+# --- Secrets ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+docker.env
+*.pem
+*.key
+
+# --- Version control -------------------------------------------------------
+.git
+.gitignore
+.gitattributes
+.github
+
+# --- Python ----------------------------------------------------------------
+.venv
+venv
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+
+# --- Seed data and caches (mounted at run time, ~93 MB) --------------------
+db/init/data
+db/data
+
+# --- Tests and notebooks ---------------------------------------------------
+tests
+notebook
+*.ipynb
+.ipynb_checkpoints
+
+# --- Docs ------------------------------------------------------------------
+*.md
+!README.md
+docs
+
+# --- Editor / OS -----------------------------------------------------------
+.vscode
+.idea
+.claude
+.DS_Store
+Thumbs.db
+
+# --- Docker itself ---------------------------------------------------------
+Dockerfile
+.dockerignore
+docker-compose.yml

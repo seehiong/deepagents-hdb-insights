@@ -10,7 +10,7 @@ def format_meters(meters):
         return f"{km:.1f}km"
     return f"{int(round(km))}km"
 
-async def mrt_node(state: PipelineState):
+async def mrt_node(state: PipelineState) -> PipelineState:
     flats = state.flats
     radius = state.mrt_radius or 800
 
@@ -41,26 +41,27 @@ async def mrt_node(state: PipelineState):
             except: res = []
 
         if not res:
+            # dist_km stays None so valuation_node falls back to the
+            # island-wide median rather than inventing a distance.
             coord_results[(lat, lon)] = {
                 "nearest_mrt": None,
-                "dist_formatted": "N/A"
+                "dist_km": None,
+                "dist_formatted": "N/A",
             }
             continue
 
         best = res[0]
         raw = best.get("dist_m")
 
-        # Determine unit from your working logic
-        if raw < 0.1:
-            meters = raw * 111000
-        elif raw < 1000:
-            meters = raw * 1000
-        else:
-            meters = raw
+        unit = best.get("dist_unit", "m")
+        meters = raw * 1000 if unit == "km" else raw
 
         coord_results[(lat, lon)] = {
             "nearest_mrt": best.get("label"),
-            "dist_formatted": format_meters(meters)
+            # dist_formatted is lossy by design ("1.3km"); dist_km carries the
+            # unrounded value the model consumes.
+            "dist_km": meters / 1000.0,
+            "dist_formatted": format_meters(meters),
         }
 
     # Attach results
@@ -69,12 +70,13 @@ async def mrt_node(state: PipelineState):
         lat, lon = f.get("lat"), f.get("lon")
         extra = coord_results.get((lat, lon), {})
         f["nearest_mrt"] = extra.get("nearest_mrt")
+        f["dist_km"] = extra.get("dist_km")
         f["dist_formatted"] = extra.get("dist_formatted")
         enriched.append(f)
 
     if enriched:
         e = enriched[0]
-        print(f"[MRT] Example: {e['street_name']} → {e['nearest_mrt']} ({e['dist_formatted']})")
+        print(f"[MRT] Example: {e['street_name']} -> {e['nearest_mrt']} ({e['dist_formatted']})")
 
     state.enriched_flats = enriched
     return state

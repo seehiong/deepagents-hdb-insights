@@ -2,19 +2,13 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# Install system dependencies
+# build-essential is kept for wheels that still compile (xgboost/numpy fall back
+# to source on some platforms); the Toolbox binary and its curl/wget fetch are
+# gone along with the database.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-        gcc wget curl build-essential && \
+        gcc build-essential && \
     rm -rf /var/lib/apt/lists/*
-
-# ---------------------------
-# Install GENAI Toolbox binary
-# ---------------------------
-ENV TOOLBOX_VERSION=0.22.0
-RUN curl -L -o /usr/local/bin/toolbox \
-      https://storage.googleapis.com/genai-toolbox/v${TOOLBOX_VERSION}/linux/amd64/toolbox \
-    && chmod +x /usr/local/bin/toolbox
 
 # Copy project
 COPY . .
@@ -25,6 +19,6 @@ RUN uv sync --frozen
 
 ENV PATH="/app/.venv/bin:$PATH"
 
-EXPOSE 8000 7860 5000
+EXPOSE 8000 7860
 
 CMD ["bash", "-c", "echo 'Use docker-compose to run'"]

@@ -1,0 +1,44 @@
+# Normalize line endings.
+#
+# This repo previously had no .gitattributes and core.autocrlf=false, so the
+# exact bytes a tool wrote were what git diffed. A script that rewrote a file
+# with LF turned a ~20-line edit into a 775-line diff, and two commits
+# (d86445c, f12fc01) exist purely to repair line endings.
+#
+# `text=auto` makes git store text as LF in the repository and check it out
+# per the platform, so the working tree can be CRLF on Windows while history
+# stays clean and diffs stay proportionate.
+* text=auto
+
+# Files that must keep LF regardless of platform: shell scripts and anything
+# executed inside the Linux containers. CRLF here breaks the shebang line.
+*.sh            text eol=lf
+Dockerfile      text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+start.sh        text eol=lf
+
+# Windows-only scripts keep CRLF.
+*.bat           text eol=crlf
+*.ps1           text eol=crlf
+
+# Binary files: never touch, never diff as text.
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.ico           binary
+*.pdf           binary
+*.zip           binary
+*.gz            binary
+*.bst           binary
+*.ubj           binary
+*.joblib        binary
+*.parquet       binary
+
+# Generated/vendored files: collapse in diffs and exclude from language stats.
+uv.lock         linguist-generated=true -diff
+*.geojson       linguist-generated=true -diff
+
+# Large CSV seed data: treat as data, not source.
+db/init/data/*.csv  linguist-vendored=true

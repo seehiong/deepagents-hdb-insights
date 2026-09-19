@@ -3,7 +3,9 @@
 ###########################################################
 .env
 .env.*
-!.env.example   # keep example env
+# Negation must follow the rule it overrides, and gitignore has no inline
+# comments -- the pattern would include the comment text.
+!.env.example
 
 ###########################################################
 # PYTHON CACHE / VENV
@@ -22,7 +24,8 @@ ENV/
 ###########################################################
 # EDITOR / IDE FILES
 ###########################################################
-.vscode/
+.vscode/*
+!.vscode/settings.json
 .idea/
 
 ###########################################################
@@ -57,7 +60,6 @@ db/data/*.zip
 # Docker build context exclusions
 docker-compose.override.yml
 docker.env
-.dockerignore
 
 ###########################################################
 # LOGS
@@ -81,3 +83,8 @@ toolbox-debug
 *.db
 *.sqlite
 *.sqlite3
+
+# OneMap geocoding caches. These ARE committed: each one represents hours of
+# rate-limited API calls, and shipping them means a fresh clone needs no
+# network access to run. The sibling hdb-price-predictor repo does the same.
+!db/init/data/.onemap_*_cache.json
