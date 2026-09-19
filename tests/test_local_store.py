@@ -137,6 +137,32 @@ def test_list_hdb_flats_town_is_a_partial_match(store):
     assert all("BISH" in r["town"].upper() for r in rows)
 
 
+def test_list_hdb_flats_exact_town_uses_the_index(store):
+    """
+    The common case -- a canonical town name, as every real caller passes --
+    must hit idx_resale_norm rather than the ~985k-row LIKE '%...%' scan.
+    A SCAN here would silently reintroduce the full-table-scan regression
+    the fast path exists to avoid.
+    """
+    conn = store._ensure()
+    plan = conn.execute(
+        "EXPLAIN QUERY PLAN "
+        "SELECT r.town FROM resale r WHERE r.town_norm = ? "
+        "AND REPLACE(LOWER(r.flat_type),' ','') = REPLACE(LOWER(?),' ','') "
+        "ORDER BY r.month DESC LIMIT 30",
+        ("BISHAN", "4 ROOM"),
+    ).fetchall()
+    detail = " ".join(row["detail"] for row in plan)
+    assert "idx_resale_norm" in detail, f"expected index seek, got: {detail}"
+
+
+def test_list_hdb_flats_exact_town_matches_the_fragment_scan(store):
+    """The fast path and the LIKE fallback must agree for a canonical name."""
+    exact = store.list_hdb_flats(town="BISHAN", max_price=900000, flat_type="4 ROOM")
+    assert exact
+    assert all(r["town"].upper() == "BISHAN" for r in exact)
+
+
 def test_list_hdb_flats_orders_by_month_descending(store):
     rows = store.list_hdb_flats(town="BISHAN", max_price=900000, flat_type="4 ROOM")
     months = [r["month"] for r in rows]

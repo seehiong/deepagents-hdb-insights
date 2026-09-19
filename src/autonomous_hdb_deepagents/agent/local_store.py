@@ -153,7 +153,14 @@ def _build() -> None:
         """CREATE TABLE resale (
             month TEXT, town TEXT, flat_type TEXT, block TEXT, street_name TEXT,
             storey_range TEXT, floor_area_sqm REAL, flat_model TEXT,
-            lease_commence_date INTEGER, remaining_lease TEXT, resale_price REAL
+            lease_commence_date INTEGER, remaining_lease TEXT, resale_price REAL,
+            -- Generated, not inserted: mirror the normalisations
+            -- list_hdb_flats applies at query time (UPPER(town),
+            -- REPLACE(LOWER(flat_type), ' ', '')) so an exact match against
+            -- these columns can use an index -- see idx_resale_norm below.
+            town_norm TEXT GENERATED ALWAYS AS (UPPER(town)) STORED,
+            flat_type_norm TEXT
+                GENERATED ALWAYS AS (REPLACE(LOWER(flat_type), ' ', '')) STORED
         )"""
     )
 
@@ -175,10 +182,28 @@ def _build() -> None:
             )
             for r in _read_csv(path)
         ]
-        conn.executemany("INSERT INTO resale VALUES (?,?,?,?,?,?,?,?,?,?,?)", batch)
+        # Named columns, not bare VALUES(...): town_norm/flat_type_norm are
+        # generated, so the positional slot count no longer matches the
+        # table's column count.
+        conn.executemany(
+            """INSERT INTO resale (
+                month, town, flat_type, block, street_name, storey_range,
+                floor_area_sqm, flat_model, lease_commence_date,
+                remaining_lease, resale_price
+            ) VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+            batch,
+        )
         total += len(batch)
 
     conn.execute("CREATE INDEX idx_resale ON resale (town, flat_type, month DESC)")
+    # Fast path for list_hdb_flats: an exact match on the normalised columns
+    # (what every real caller passes -- mrt_resolve_node and intent_node both
+    # produce a canonical, uppercased town) can use this index. The original
+    # UPPER(town) LIKE '%...%' scan still runs as a fallback for genuine
+    # fragments, which this index cannot serve.
+    conn.execute(
+        "CREATE INDEX idx_resale_norm ON resale (town_norm, flat_type_norm, month DESC)"
+    )
 
     # Block coordinates, so list-hdb-flats can return lat/lon like the SQL tool.
     conn.execute(
@@ -263,20 +288,21 @@ def distance_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
 # ---------------------------------------------------------------------------
 # Tool implementations -- signatures mirror the tool parameters the nodes pass
 # ---------------------------------------------------------------------------
-def list_hdb_flats(town=None, max_price=None, flat_type=None, limit: int = 30):
-    conn = _ensure()
-    sql = [
-        """SELECT r.town, r.block, r.street_name, r.flat_type, r.resale_price,
-                  r.month, r.storey_range, r.floor_area_sqm, r.flat_model,
-                  r.lease_commence_date, p.lat, p.lon
-           FROM resale r
-           LEFT JOIN property p ON r.block = p.blk_no AND r.street_name = p.street
-           WHERE 1=1"""
-    ]
+_SELECT = """SELECT r.town, r.block, r.street_name, r.flat_type, r.resale_price,
+                    r.month, r.storey_range, r.floor_area_sqm, r.flat_model,
+                    r.lease_commence_date, p.lat, p.lon
+             FROM resale r
+             LEFT JOIN property p ON r.block = p.blk_no AND r.street_name = p.street
+             WHERE 1=1"""
+
+
+def _list_hdb_flats_query(town_clause, town_param, max_price, flat_type, limit):
+    """Shared price/flat_type/order-by clauses for both matching strategies."""
+    sql = [_SELECT]
     params = []
-    if town:
-        sql.append("AND UPPER(r.town) LIKE ?")
-        params.append(f"%{str(town).upper()}%")
+    if town_clause:
+        sql.append(town_clause)
+        params.append(town_param)
     if max_price is not None:
         sql.append("AND r.resale_price <= ?")
         params.append(float(max_price))
@@ -287,8 +313,35 @@ def list_hdb_flats(town=None, max_price=None, flat_type=None, limit: int = 30):
         params.append(str(flat_type))
     sql.append("ORDER BY r.month DESC LIMIT ?")
     params.append(int(limit))
+    return " ".join(sql), params
 
-    rows = conn.execute(" ".join(sql), params).fetchall()
+
+def list_hdb_flats(town=None, max_price=None, flat_type=None, limit: int = 30):
+    """
+    Every real caller (mrt_resolve_node's TOWN_CODE_MAP, intent_node's
+    upper-cased LLM extraction) passes a canonical, full town name, so try
+    that as an exact match against town_norm first -- idx_resale_norm serves
+    it directly, versus a ~985k-row scan for the UPPER(town) LIKE '%...%'
+    match below. That scan still runs, but only as a fallback for a genuine
+    fragment (e.g. "BISH"), which an exact match can't find and which the
+    tool has always supported (test_list_hdb_flats_town_is_a_partial_match).
+    """
+    conn = _ensure()
+
+    if town:
+        sql, params = _list_hdb_flats_query(
+            "AND r.town_norm = ?", str(town).upper(), max_price, flat_type, limit
+        )
+        rows = conn.execute(sql, params).fetchall()
+        if rows:
+            return [dict(r) for r in rows]
+
+    sql, params = _list_hdb_flats_query(
+        "AND UPPER(r.town) LIKE ?" if town else None,
+        f"%{str(town).upper()}%" if town else None,
+        max_price, flat_type, limit,
+    )
+    rows = conn.execute(sql, params).fetchall()
     return [dict(r) for r in rows]
 
 
